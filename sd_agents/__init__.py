@@ -1,1 +1,1 @@
-"""StillDiscount posting agents (Google ADK). Read-only: nothing here posts."""
+# StillDiscount posting agents. Read-only: nothing here posts.

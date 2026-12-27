@@ -1,5 +1,5 @@
-"""A local stand-in for the StillDiscount admin MCP, serving the fixtures over
-streamable HTTP. Used only to test the live McpSource client path."""
+# A local stand-in for the admin MCP that serves the fixtures.
+# Only used to test the live MCP code path without the real server.
 import json
 import sys
 from pathlib import Path

@@ -1,15 +1,12 @@
-"""Entry point for `adk web` / `adk run`: exposes root_agent.
-
-Uses the live admin MCP when SD_MCP_URL is set, else the fixtures snapshot.
-"""
+# Entry point for `adk web` and `adk run`.
+# Uses the live admin MCP when SD_MCP_URL is set, otherwise the saved fixtures.
 import os
 from pathlib import Path
 
 from .agents import build_coordinator
 from .data import make_source
 
-_root = Path(__file__).resolve().parent.parent
-root_agent = build_coordinator(
-    make_source("mcp" if os.environ.get("SD_MCP_URL") else "fixtures", _root / "fixtures"),
-    use_gemini=bool(os.environ.get("GOOGLE_API_KEY")),
-)
+project_folder = Path(__file__).resolve().parent.parent
+source_kind = "mcp" if os.environ.get("SD_MCP_URL") else "fixtures"
+root_agent = build_coordinator(make_source(source_kind, project_folder / "fixtures"),
+                               use_gemini=bool(os.environ.get("GOOGLE_API_KEY")))

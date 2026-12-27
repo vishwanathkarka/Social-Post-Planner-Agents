@@ -1,14 +1,12 @@
-"""Pure scoring functions. No I/O here, so every agent's logic is easy to test
-and to explain: each function returns a number plus the reasons behind it."""
-from __future__ import annotations
+# All the scoring maths lives here. No network or file access,
+# so every rule can be tested on its own.
 
 import hashlib
 import math
 import re
-from dataclasses import dataclass, field
 
-# ---------------------------------------------------------------- topics
-TOPICS: dict[str, list[str]] = {
+# Keywords used to guess a course's topic from its title.
+TOPICS = {
     "ai": ["ai", "llm", "gpt", "genai", "generative", "agent", "agentic", "machine learning",
            "ml", "neural", "prompt", "chatbot", "ollama", "deepseek", "midjourney", "nvidia", "mlops"],
     "cloud_devops": ["aws", "azure", "gcp", "google cloud", "az-", "kubernetes", "devops", "terraform",
@@ -24,38 +22,45 @@ TOPICS: dict[str, list[str]] = {
     "design": ["design", "ux", "ui", "autocad", "solidworks", "game"],
 }
 
-LANG_TAG = re.compile(r"^\s*\[(AR|FR|ES|TR|DE|PT|IT|JA|RU)\]", re.I)
-
-
-def topic_of(title: str) -> str:
-    t = " " + title.lower() + " "
-    best, hits = "other", 0
-    for topic, words in TOPICS.items():
-        n = sum(1 for w in words if re.search(r"(?<![a-z])" + re.escape(w), t))
-        if n > hits:
-            best, hits = topic, n
-    return best
-
-
+LANGUAGE_TAG = re.compile(r"^\s*\[(AR|FR|ES|TR|DE|PT|IT|JA|RU)\]", re.I)
 FOREIGN_WORDS = re.compile(r"\b(cours|avec|pour|und|für|mit|einführen|con|para|curso|ile|yapay|zeka|"
                            r"ingénierie|projets|construye|aplicación|auditoria|avançada|deutsch lernen)\b", re.I)
 
 
-def is_non_english(title: str) -> bool:
-    if LANG_TAG.match(title) or FOREIGN_WORDS.search(title):
+def get_topic(title):
+    text = " " + title.lower() + " "
+    best_topic = "other"
+    best_count = 0
+    for topic, words in TOPICS.items():
+        count = 0
+        for word in words:
+            if re.search(r"(?<![a-z])" + re.escape(word), text):
+                count += 1
+        if count > best_count:
+            best_topic = topic
+            best_count = count
+    return best_topic
+
+
+def is_non_english(title):
+    if LANGUAGE_TAG.match(title) or FOREIGN_WORDS.search(title):
         return True
-    letters = [c for c in title if c.isalpha()]
-    return bool(letters) and sum(ord(c) > 0x024F for c in letters) / len(letters) > 0.3
+    letters = [ch for ch in title if ch.isalpha()]
+    if not letters:
+        return False
+    non_latin = [ch for ch in letters if ord(ch) > 0x024F]
+    return len(non_latin) / len(letters) > 0.3
 
 
-# ---------------------------------------------------------------- course picker
-DEFAULT_COURSE_WEIGHTS = {
-    "interest": 0.35,     # smoothed click-through on the site today
+# ---------------- course picker ----------------
+
+# How much each signal counts. The last four are only used when the data has them.
+COURSE_WEIGHTS = {
+    "interest": 0.35,     # click rate on the site today
     "topic_prior": 0.20,  # how this topic clicked over the last 30 days
-    "trend": 0.15,        # topic doing better today than its 30-day normal
-    "demand": 0.10,       # views today (log, so bot spikes don't dominate)
+    "trend": 0.15,        # topic clicking better today than usual
+    "demand": 0.10,       # views today
     "members": 0.05,      # signed-in members clicked it
-    # used only when the data source provides them (see README "Data gaps"):
     "rating": 0.10,
     "reviews": 0.05,
     "price": 0.05,
@@ -63,111 +68,121 @@ DEFAULT_COURSE_WEIGHTS = {
 }
 
 
-@dataclass
-class Course:
-    course_id: str
-    title: str
-    views: int = 0
-    clicks: int = 0
-    member_clicks: int = 0
-    rating: float | None = None
-    reviews: int | None = None
-    original_price: float | None = None
-    hours_left: float | None = None
-    topic: str = ""
-    score: float = 0.0
-    parts: dict = field(default_factory=dict)
-    reason: str = ""
+def topic_totals(courses):
+    totals = {}
+    for course in courses:
+        topic = get_topic(course["title"])
+        if topic not in totals:
+            totals[topic] = {"views": 0, "clicks": 0, "count": 0}
+        totals[topic]["views"] += course.get("views", 0)
+        totals[topic]["clicks"] += course.get("clicks", 0)
+        totals[topic]["count"] += 1
+    return totals
 
 
-def topic_stats(rows: list[dict]) -> dict[str, dict]:
-    out: dict[str, dict] = {}
-    for r in rows:
-        t = topic_of(r["title"])
-        s = out.setdefault(t, {"views": 0, "clicks": 0, "n": 0})
-        s["views"] += r.get("views", 0)
-        s["clicks"] += r.get("clicks", 0)
-        s["n"] += 1
-    return out
+def score_courses(candidates, history, topic_weights, skip_ids):
+    # Score today's courses. Returns a list of dicts, best first.
+    month = topic_totals(history)
+    today = topic_totals(candidates)
 
+    best_month_rate = 1
+    if month:
+        best_month_rate = max(t["clicks"] / t["count"] for t in month.values()) or 1
+    max_views = max([c.get("views", 0) for c in candidates] + [1])
 
-def score_courses(candidates: list[dict], history_30d: list[dict], topic_weights: dict[str, float],
-                  recently_posted: set[str], weights: dict | None = None) -> list[Course]:
-    w = {**DEFAULT_COURSE_WEIGHTS, **(weights or {})}
-    hist = topic_stats(history_30d)
-    today = topic_stats(candidates)
-    max_hist = max((s["clicks"] / s["n"] for s in hist.values()), default=1) or 1
-    max_views = max((c.get("views", 0) for c in candidates), default=1) or 1
+    results = []
+    for course in candidates:
+        if course["course_id"] in skip_ids:
+            continue  # posted in the last few days
 
-    courses: list[Course] = []
-    for r in candidates:
-        if r["course_id"] in recently_posted:
-            continue  # plan: skip courses posted recently
-        c = Course(**{k: r.get(k) for k in ("course_id", "title")},
-                   views=r.get("views", 0), clicks=r.get("clicks", 0),
-                   member_clicks=r.get("member_clicks", 0),
-                   rating=r.get("rating"), reviews=r.get("reviews"),
-                   original_price=r.get("original_price"), hours_left=r.get("hours_left"))
-        c.topic = topic_of(c.title)
-        p: dict[str, float] = {}
-        # Bayesian-smoothed CTR: 1 click / 5 views prior, so 1/1 doesn't beat 6/12.
-        ctr = (c.clicks + 1) / (c.views + 5)
-        p["interest"] = min(1.0, ctr / 0.5)
-        h = hist.get(c.topic)
-        p["topic_prior"] = (h["clicks"] / h["n"]) / max_hist if h else 0.3
-        if h and h["views"]:
-            hist_ctr = (h["clicks"] + 1) / (h["views"] + 5)
-            td = today[c.topic]
-            today_ctr = (td["clicks"] + 1) / (td["views"] + 5)
-            p["trend"] = max(0.0, min(1.0, 0.5 * today_ctr / hist_ctr))
+        views = course.get("views", 0)
+        clicks = course.get("clicks", 0)
+        topic = get_topic(course["title"])
+        parts = {}
+
+        # Smoothed click rate, so 1 click from 1 view doesn't beat 6 from 12.
+        click_rate = (clicks + 1) / (views + 5)
+        parts["interest"] = min(1.0, click_rate / 0.5)
+
+        if topic in month:
+            parts["topic_prior"] = (month[topic]["clicks"] / month[topic]["count"]) / best_month_rate
         else:
-            p["trend"] = 0.5
-        p["demand"] = math.log1p(c.views) / math.log1p(max_views)
-        p["members"] = 1.0 if c.member_clicks else 0.0
-        if c.rating is not None:
-            p["rating"] = max(0.0, (c.rating - 3.5) / 1.5)
-        if c.reviews is not None:
-            p["reviews"] = min(1.0, math.log1p(c.reviews) / math.log1p(5000))
-        if c.original_price is not None:
-            p["price"] = min(1.0, math.log1p(c.original_price) / math.log1p(200))
-        if c.hours_left is not None:
-            p["expiry"] = 1.0 if c.hours_left < 24 else 0.4 if c.hours_left < 72 else 0.1
+            parts["topic_prior"] = 0.3
 
-        used = {k: v for k, v in p.items() if k in w}
-        base = sum(w[k] * v for k, v in used.items()) / sum(w[k] for k in used)
-        mult = topic_weights.get(c.topic, 1.0)
-        if is_non_english(c.title):
-            mult *= 0.6  # English captions; non-English courses click less
-            p["non_english"] = 1.0
-        c.score = round(base * mult, 4)
-        c.parts = {k: round(v, 3) for k, v in p.items()}
-        c.reason = _course_reason(c, w)
-        courses.append(c)
-    courses.sort(key=lambda x: x.score, reverse=True)
-    return courses
+        if topic in month and month[topic]["views"]:
+            month_rate = (month[topic]["clicks"] + 1) / (month[topic]["views"] + 5)
+            today_rate = (today[topic]["clicks"] + 1) / (today[topic]["views"] + 5)
+            parts["trend"] = max(0.0, min(1.0, 0.5 * today_rate / month_rate))
+        else:
+            parts["trend"] = 0.5
+
+        parts["demand"] = math.log1p(views) / math.log1p(max_views)  # log so bot spikes don't win
+        parts["members"] = 1.0 if course.get("member_clicks") else 0.0
+
+        # Optional fields, only if the data source gives them.
+        if course.get("rating") is not None:
+            parts["rating"] = max(0.0, (course["rating"] - 3.5) / 1.5)
+        if course.get("reviews") is not None:
+            parts["reviews"] = min(1.0, math.log1p(course["reviews"]) / math.log1p(5000))
+        if course.get("original_price") is not None:
+            parts["price"] = min(1.0, math.log1p(course["original_price"]) / math.log1p(200))
+        if course.get("hours_left") is not None:
+            hours = course["hours_left"]
+            parts["expiry"] = 1.0 if hours < 24 else 0.4 if hours < 72 else 0.1
+
+        total = sum(COURSE_WEIGHTS[k] * v for k, v in parts.items())
+        weight_sum = sum(COURSE_WEIGHTS[k] for k in parts)
+        score = total / weight_sum * topic_weights.get(topic, 1.0)
+
+        if is_non_english(course["title"]):
+            score *= 0.6  # our captions are English
+            parts["non_english"] = 1.0
+
+        results.append({
+            "course_id": course["course_id"],
+            "title": course["title"],
+            "views": views,
+            "clicks": clicks,
+            "rating": course.get("rating"),
+            "topic": topic,
+            "score": round(score, 4),
+            "parts": {k: round(v, 3) for k, v in parts.items()},
+        })
+
+    for item in results:
+        item["reason"] = course_reason(item)
+    results.sort(key=lambda item: item["score"], reverse=True)
+    return results
 
 
-def _course_reason(c: Course, w: dict) -> str:
+def course_reason(item):
+    topic = item["topic"].replace("_", " ")
     labels = {
-        "interest": f"{c.clicks} of {c.views} visitors clicked today",
-        "topic_prior": f"{c.topic.replace('_', ' ')} courses clicked well this month",
-        "trend": f"{c.topic.replace('_', ' ')} is clicking above its usual rate today",
-        "demand": f"{c.views} views today",
+        "interest": f"{item['clicks']} of {item['views']} visitors clicked today",
+        "topic_prior": f"{topic} courses clicked well this month",
+        "trend": f"{topic} is clicking above its usual rate today",
+        "demand": f"{item['views']} views today",
         "members": "signed-in members clicked it",
-        "rating": f"rated {c.rating}",
+        "rating": f"rated {item['rating']}",
         "expiry": "coupon ends soon",
     }
-    ranked = sorted(((w.get(k, 0) * v, k) for k, v in c.parts.items() if k in labels), reverse=True)
-    return "; ".join(labels[k] for _, k in ranked[:2])
+    ranked = []
+    for key, value in item["parts"].items():
+        if key in labels:
+            ranked.append((COURSE_WEIGHTS[key] * value, key))
+    ranked.sort(reverse=True)
+    return "; ".join(labels[key] for _, key in ranked[:2])
 
 
-# ---------------------------------------------------------------- poster picker
+# ---------------- poster picker ----------------
+
 MOOD_WORDS = {
     "urgency": ["countdown", "24 hours", "calendar", "notification", "clock", "big number", "breaking",
                 "caution", "price tag", "coupon", "receipt", "progress"],
     "top_rated": ["top rated", "podium", "award", "hero", "spotlight", "trading cards", "magazine",
                   "museum", "scoreboard"],
 }
+
 TOPIC_POSTER_WORDS = {
     "ai": ["brain", "gemini", "holo", "console", "level up", "skill tree", "pixel", "3d"],
     "cloud_devops": ["console", "kanban", "metro", "roadmap", "toolkit", "desk"],
@@ -180,12 +195,13 @@ TOPIC_POSTER_WORDS = {
 }
 
 
-def slot_mood(ist_hour: int, plan_rules: list[dict]) -> str:
-    """Read his posting plan (times in India time) and turn a rule into a mood."""
+def slot_mood(india_hour, plan_rules):
+    # The posting plan rules are written in India time.
     for rule in plan_rules:
-        for win in rule.get("when", {}).get("windows", []):
-            a, b = int(win["start"][:2]), int(win["end"][:2])
-            if a <= ist_hour < b:
+        for window in rule.get("when", {}).get("windows", []):
+            start = int(window["start"][:2])
+            end = int(window["end"][:2])
+            if start <= india_hour < end:
                 name = rule.get("name", "").lower()
                 if "urgen" in name or "expire" in name:
                     return "urgency"
@@ -194,77 +210,95 @@ def slot_mood(ist_hour: int, plan_rules: list[dict]) -> str:
     return "any"
 
 
-def _hits(name: str, words: list[str]) -> float:
-    n = name.lower()
-    return min(1.0, sum(1 for w in words if w in n) / 1.0)
+def name_has_any(name, words):
+    name = name.lower()
+    return 1.0 if any(word in name for word in words) else 0.0
 
 
-def score_posters(templates: list[dict], n_courses: int, topic: str, mood: str,
-                  template_weights: dict[str, float], used_recently: set[str], seed: str) -> list[dict]:
-    out = []
-    for t in templates:
-        if not t.get("active"):
+def score_posters(templates, course_count, topic, mood, template_weights, used_recently, seed):
+    results = []
+    for template in templates:
+        if not template.get("active"):
             continue
-        need = t.get("required_courses") or 0
-        if n_courses == 1 and need != 1:
+        needs = template.get("required_courses") or 0
+        if course_count == 1 and needs != 1:
             continue
-        if n_courses > 1 and not (2 <= need <= n_courses):
+        if course_count > 1 and not (2 <= needs <= course_count):
             continue
-        name = t["name"]
-        mood_fit = _hits(name, MOOD_WORDS.get(mood, [])) if mood != "any" else 0.5
-        topic_fit = _hits(name, TOPIC_POSTER_WORDS.get(topic, []))
-        learned = template_weights.get(t["key"], 1.0)  # 1.0 = no evidence yet
-        fresh = 0.0 if t["key"] in used_recently else 1.0
-        # small deterministic jitter so ties rotate day to day (exploration)
-        jitter = int(hashlib.sha1((seed + t["key"]).encode()).hexdigest()[:4], 16) / 0xFFFF
+
+        name = template["name"]
+        key = template["key"]
+        mood_fit = name_has_any(name, MOOD_WORDS.get(mood, [])) if mood != "any" else 0.5
+        topic_fit = name_has_any(name, TOPIC_POSTER_WORDS.get(topic, []))
+        learned = template_weights.get(key, 1.0)  # 1.0 means no history yet
+        fresh = 0.0 if key in used_recently else 1.0
+        # Small fixed "random" bit so ties rotate from day to day.
+        jitter = int(hashlib.sha1((seed + key).encode()).hexdigest()[:4], 16) / 0xFFFF
+
         score = 0.30 * mood_fit + 0.25 * topic_fit + 0.25 * min(learned, 2) / 2 + 0.10 * fresh + 0.10 * jitter
+
         why = []
-        if mood_fit >= 1:
+        if mood_fit == 1:
             why.append(f"fits the {mood.replace('_', ' ')} slot")
-        if topic_fit >= 1:
+        if topic_fit == 1:
             why.append(f"suits {topic.replace('_', ' ')} courses")
         if learned > 1.05:
             why.append("did well before")
         if not why:
             why.append("fresh template for variety" if fresh else "best remaining fit")
-        out.append({"key": t["key"], "scheduler_key": t.get("scheduler_key"), "name": name,
-                    "required_courses": need, "score": round(score, 4), "reason": ", ".join(why)})
-    out.sort(key=lambda x: x["score"], reverse=True)
-    return out
+
+        results.append({
+            "key": key,
+            "scheduler_key": template.get("scheduler_key"),
+            "name": name,
+            "required_courses": needs,
+            "score": round(score, 4),
+            "reason": ", ".join(why),
+        })
+    results.sort(key=lambda item: item["score"], reverse=True)
+    return results
 
 
-# ---------------------------------------------------------------- engagement predictor
-def hourly_rates(hours_30d: dict, days: int = 30) -> dict[str, dict[int, float]]:
-    """Average visits from posts per platform per UTC hour, per day."""
-    rates: dict[str, dict[int, float]] = {}
-    for row in hours_30d["hours"]:
-        for src, n in row.get("bySource", {}).items():
-            rates.setdefault(src, {})[row["hour"]] = n / days
+# ---------------- click predictor ----------------
+
+def hourly_rates(hours_data, days=30):
+    # Average visits from our posts per platform per UTC hour, per day.
+    rates = {}
+    for row in hours_data["hours"]:
+        for platform, visits in row.get("bySource", {}).items():
+            rates.setdefault(platform, {})[row["hour"]] = visits / days
     return rates
 
 
-def enroll_rates(clicks_by_source: dict) -> dict[str, float]:
-    out = {}
-    for s in clicks_by_source.get("sources", []):
-        if s.get("kind") == "post" and s.get("visits"):
-            out[s["label"].lower()] = s["clicks"] / s["visits"]
-    return out
+def enroll_rates(source_data):
+    # Share of post visits that go on to click Enroll, per platform.
+    rates = {}
+    for source in source_data.get("sources", []):
+        if source.get("kind") == "post" and source.get("visits"):
+            rates[source["label"].lower()] = source["clicks"] / source["visits"]
+    return rates
 
 
-def predict(platform: str, utc_hour: int, course_score: float, template_key: str,
-            rates: dict, slot_adj: dict, template_weights: dict, enroll: dict) -> dict:
+def predict(platform, utc_hour, course_score, template_key, rates, slot_adj, template_weights, enroll):
     base = rates.get(platform, {}).get(utc_hour, 0.0)
-    adj = slot_adj.get(platform, {}).get(str(utc_hour), 1.0)
-    course_mult = 0.7 + 0.6 * min(1.0, course_score / 0.6)
-    poster_mult = template_weights.get(template_key, 1.0)
-    visits = base * adj * course_mult * poster_mult
-    return {"visits": round(visits, 1), "enroll_clicks": round(visits * enroll.get(platform, 0.0), 1),
-            "base": round(base, 2), "slot_adj": round(adj, 2), "course_mult": round(course_mult, 2),
-            "poster_mult": round(poster_mult, 2)}
+    adjust = slot_adj.get(platform, {}).get(str(utc_hour), 1.0)
+    course_factor = 0.7 + 0.6 * min(1.0, course_score / 0.6)
+    poster_factor = template_weights.get(template_key, 1.0)
+    visits = base * adjust * course_factor * poster_factor
+    return {
+        "visits": round(visits, 1),
+        "enroll_clicks": round(visits * enroll.get(platform, 0.0), 1),
+        "base": round(base, 2),
+        "slot_adj": round(adjust, 2),
+        "course_mult": round(course_factor, 2),
+        "poster_mult": round(poster_factor, 2),
+    }
 
 
-# ---------------------------------------------------------------- learner
-def update(old: float, actual: float, predicted: float, lr: float, lo: float, hi: float) -> float:
-    """Multiplicative update: move part of the way toward actual/predicted."""
+# ---------------- learner ----------------
+
+def update(old, actual, predicted, rate, low, high):
+    # Move the weight part of the way towards actual / predicted, within limits.
     ratio = (actual + 1) / (predicted + 1)
-    return round(max(lo, min(hi, old * ratio ** lr)), 4)
+    new = old * ratio ** rate
+    return round(max(low, min(high, new)), 4)
