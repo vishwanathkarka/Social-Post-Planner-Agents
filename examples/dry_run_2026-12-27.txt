@@ -1,0 +1,34 @@
+
+StillDiscount posting plan for 2026-12-27 (New York)  [data: fixtures, DRY RUN]
+
+09:00 NY (19:30 IST)  single, top_rated slot
+  course : Cybersecurity & Ethical Hacking: Master Mock Exams
+  poster : Spotlight - Vinyl Drop  [spotlight-vinyl-drop]
+  predict: telegram: 6.5 visits / 3.5 enrolls  linkedin: 5.2 visits / 0.0 enrolls
+  why    : 3 of 5 visitors clicked today; security courses clicked well this month; poster fits the top rated slot
+
+12:00 NY (22:30 IST)  single, any slot
+  course : Kubernetes & Cloud Native: CKA/CKAD Mock Exams
+  poster : Wrapped: your learning  [wrapped-your-learning]
+  predict: telegram: 0.3 visits / 0.2 enrolls  linkedin: 4.5 visits / 0.0 enrolls
+  why    : 2 of 4 visitors clicked today; cloud devops courses clicked well this month; poster fresh template for variety
+
+15:00 NY (01:30 IST)  single, any slot
+  course : Data Engineering & Big Data: Master Mock Interviews
+  poster : Big number stat  [promo-big-number-4x5]
+  predict: telegram: 0.6 visits / 0.3 enrolls  linkedin: 5.6 visits / 0.1 enrolls
+  why    : 2 of 5 visitors clicked today; data courses clicked well this month; poster suits data courses
+
+18:00 NY (04:30 IST)  roundup, any slot
+  course : SC-100 Practice Tests 2027: Cybersecurity Architect +3 more
+  poster : Caution Tape  [caution-tape]
+  predict: telegram: 0.1 visits / 0.0 enrolls  linkedin: 5.4 visits / 0.0 enrolls
+  why    : 1 of 2 visitors clicked today; security courses clicked well this month; poster suits security courses
+
+20:00 NY (06:30 IST)  single, urgency slot
+  course : DP-750 Practice Tests 2027: Azure Databricks Data Engineer
+  poster : Progress bar  [promo-progress-bar-4x5]
+  predict: telegram: 19.0 visits / 10.2 enrolls  linkedin: 0.4 visits / 0.0 enrolls
+  why    : 1 of 2 visitors clicked today; data courses clicked well this month; poster fits the urgency slot, suits data courses
+
+Best hours per platform (New York): telegram 20:00, 10:00, 09:00; linkedin 15:00, 18:00, 09:00
