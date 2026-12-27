@@ -1,348 +1,1007 @@
 {
-"available": true,
-"items": [
-{
-"course_id": "xpuMKvBO2XskBWLDmHm7TiD7",
-"title": "[AR] دورة ماجستير في هندسة الذكاء الاصطناعي (AI)",
-"views": 39,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "CruQ--DCxbkpe6jb25T-3zFp",
-"title": "Responsible AI, Ethics & Governance Practice Tests [2026]",
-"views": 17,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "fhufXFLWxevtm9d7cVahI-BK",
-"title": "Digital Marketing Mastery: SEO, Social Media & Ads Quizzes",
-"views": 12,
-"clicks": 2,
-"member_clicks": 0
-},
-{
-"course_id": "sIWkwLeylzMJ7SOp3MomUAmT",
-"title": "School of AI Certified Solutions Architect (Associate)",
-"views": 7,
-"clicks": 1,
-"member_clicks": 1
-},
-{
-"course_id": "fl4zTbP6l-QJ6uOXoqAfAH0L",
-"title": "Pass AWS Security SCS-C03 Fast – 6 Full Practice Exams 2026",
-"views": 6,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "0wUucJ_IcnrkpNa9nSXFYA0u",
-"title": "PHP Laravel: Build Hotel Booking Management System",
-"views": 6,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "21_YFTTgs7NHFR-X4gJ36zY-",
-"title": "Cybersecurity & Ethical Hacking: Master Mock Exams",
-"views": 5,
-"clicks": 3,
-"member_clicks": 1
-},
-{
-"course_id": "4EstQi2oLjdh-ZSJHpQpVbW6",
-"title": "Data Engineering & Big Data: Master Mock Interviews",
-"views": 5,
-"clicks": 2,
-"member_clicks": 0
-},
-{
-"course_id": "BdxfcQQEhx2dSY-6nYmpgXuc",
-"title": "AI Made Simple for Kids: Fun Learning with Technology",
-"views": 5,
-"clicks": 1,
-"member_clicks": 1
-},
-{
-"course_id": "GDYk0yKXE7qmZrQiYYHvx-Cp",
-"title": "AI-103 Azure AI Apps & Agents Developer Practice Test",
-"views": 5,
-"clicks": 1,
-"member_clicks": 1
-},
-{
-"course_id": "kj6vBFhjRmyP9iIyYFQ5bDMH",
-"title": "Kubernetes & Cloud Native: CKA/CKAD Mock Exams",
-"views": 4,
-"clicks": 2,
-"member_clicks": 1
-},
-{
-"course_id": "zWrgkFBqHIX1dOW-G5JHjexv",
-"title": "Design & UX/UI Mastery: Complete Practice Tests",
-"views": 4,
-"clicks": 2,
-"member_clicks": 0
-},
-{
-"course_id": "bKoyVqV5r4GppoEAQl1hrgxc",
-"title": "Generative AI Engineering: Master Mock Interviews",
-"views": 4,
-"clicks": 1,
-"member_clicks": 1
-},
-{
-"course_id": "U2TispWWSMT53LJgsxEc0V28",
-"title": "Mobile App Dev Architecture: Master Mock Interviews",
-"views": 4,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "3Xl5FfMqG9ryXeRAYIlFITTQ",
-"title": "Full Stack Web Dev & System Design: Mock Interviews",
-"views": 4,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "li5koi0lc9jiae0a05cvii",
-"title": "[TR] Ollama ile Yapay Zeka: Llama, Deepseek, Mistral, QwQ",
-"views": 4,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "c5-DDO-_-g_-NsCCyddIl3X1",
-"title": "AZ-305 Practice Tests: 300 Questions Explained",
-"views": 4,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "qlawlsjh7rns77558uv2wl",
-"title": "Cours de Certification Professionnelle en Ingénierie de l’IA",
-"views": 3,
-"clicks": 1,
-"member_clicks": 1
-},
-{
-"course_id": "B4yJPbUPdLnDORAEAwmVwlBV",
-"title": "AWS Solutions Architect: Real-World Scenario Mock Exams",
-"views": 3,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "0ExWiIYB_aGz0AB9ZLGMkx6h",
-"title": "AZ-400 Practice Tests: 298 Questions Explained",
-"views": 3,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "6JlpA4P-xOWY1nzxyVUqy_fj",
-"title": "Investment Banking & Corporate Finance: Mock Interviews",
-"views": 3,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "7H7kgQqQevFNzLtia55PZ7MZ",
-"title": "ISO 37000 Lead Auditor Practice Exams: Governance",
-"views": 3,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "EdY4Ejv8o9bNxjEPN6IqEKe4",
-"title": "Game Development & Design: Complete Practice Tests",
-"views": 3,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "RcQnuvXPAliQRLXWF9PE0rIG",
-"title": "Solidworks : Basic to Industrial Level Certification",
-"views": 3,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "5n-fyqDbhDLZZETfkIStn7e1",
-"title": "AB-250 Practice Test Dynamics 365 Contact Center AI Engineer",
-"views": 2,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "wkEULeBLM8ca-mOU-ceWKT4c",
-"title": "Spark Developer Associate Practice Tests 2026: Databricks",
-"views": 2,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "-OU4cZcpYGBuH9zfXHShvKjA",
-"title": "AWS AI Practitioner AIF-C01 Exam [Mock Test 2026]",
-"views": 2,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "9ff57hKICWrRVqIv_w9hwBqc",
-"title": "SC-100 Practice Tests 2027: Cybersecurity Architect",
-"views": 2,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "Rb_rpG3LmYMkAViyeHuLbOJ9",
-"title": "DP-750 Practice Tests 2027: Azure Databricks Data Engineer",
-"views": 2,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "bMqY3yUlO3XiY2hKxWTpbihw",
-"title": "Excel Basics for Beginners: Real-World Practice Tests",
-"views": 2,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "3ZZaJAXD8QnPWJgyqmwBnV2z",
-"title": "Product Management: Agile, Metrics & Strategy Mock Exams",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "-KILZ98Z5DD33MI-cs6kC2ut",
-"title": "AI Engineering Practice Tests [2026]",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "CafPenDJrSmQ1x77mYfKuuRb",
-"title": "Data Analytics & Power BI: Master Mock Exams",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "kvx7r1vd37x2qv895j2z8",
-"title": "YouTube Automation Guide For Beginners: Earn Passive Income",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "kKpDFeCQvaKB8H_d03MjxLkk",
-"title": "QA Automation & SDET: Master Technical Interviews",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "Ezajdyp3e9mkNzrH6QFxlkQc",
-"title": "GCP Professional Cloud Architect: Real-World Mock Exams",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "kqg4TZZQZFoSUTvY9p1MRHfM",
-"title": "Java Enterprise & Spring Boot: Master Mock Interviews",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "BI33YPlN4pnmFvnao4oq9OeM",
-"title": "Midjourney Masterclass: Complete AI Art & Prompt Engineering",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "RKd0PhiX2ENOlrgwACUAi4-w",
-"title": "The HTML5 Course: Basic to Advanced",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "LeswkJDoiV_uJSSPbBE4b9pl",
-"title": "Salesforce Admin & Developer: Master Mock Exams",
-"views": 2,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "F0hPxXWNzSVqF50SKjnUM91E",
-"title": "AIP-C01 AWS Certified Generative AI Developer Practice Tests",
-"views": 1,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "rlGmIIiS1AshAGjh10cwWefK",
-"title": "Terraform Associate 004 Practice Tests 2027: HashiCorp",
-"views": 1,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "wunkyeBg_rdZn72dAHz3Xc1k",
-"title": "OpenSpec: Spec-Driven Development for AI Coding Assistants",
-"views": 1,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "-i6RyA__QSE_xl6gzdpg5rQK",
-"title": "Microsoft Excel Masterclass: From Beginner to Advanced",
-"views": 1,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "JYrhD8B4PfZUysR4U7WZSWvs",
-"title": "AI Testing Assessment: ML, LLM and AI Safety Practice Test",
-"views": 1,
-"clicks": 1,
-"member_clicks": 0
-},
-{
-"course_id": "h507l7ib5bu8sn9y921p89",
-"title": "Master Python Web Scraping & Automation using BS4 & Selenium",
-"views": 1,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "g0sUvTb7ED2ZuzAnqEepfEYo",
-"title": "Docker for SDET & QA: Build, Test & Automate with Containers",
-"views": 1,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "ppgJYVtvrZa_MSNM69WA08Ya",
-"title": "CEO Playbook: Generative AI Strategy and Execution",
-"views": 1,
-"clicks": 0,
-"member_clicks": 0
-},
-{
-"course_id": "yKuA4kkdN7JNrKJ4KVIJhnEX",
-"title": "Master Linux Automation: Python + Bash",
-"views": 1,
-"clicks": 0,
-"member_clicks": 0
-}
-]
+ "available": true,
+ "range": "today",
+ "days": 1,
+ "items": [
+  {
+   "course_id": "xpuMKvBO2XskBWLDmHm7TiD7",
+   "title": "[AR] دورة ماجستير في هندسة الذكاء الاصطناعي (AI)",
+   "slug": "-ar-ai--11808",
+   "status": "published",
+   "views": 39,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "CruQ--DCxbkpe6jb25T-3zFp",
+   "title": "Responsible AI, Ethics & Governance Practice Tests [2026]",
+   "slug": "responsible-ai-ethics-governance-practice-tests-2026-28550",
+   "status": "published",
+   "views": 17,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "fhufXFLWxevtm9d7cVahI-BK",
+   "title": "Digital Marketing Mastery: SEO, Social Media & Ads Quizzes",
+   "slug": "digital-marketing-mastery-seo-social-media-ads-quizzes-25695",
+   "status": "published",
+   "views": 12,
+   "clicks": 2,
+   "ctr": 16.7,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "M02GbhDV_5c55-fGzkcXe0HT",
+   "title": "AZ-120 Practice Tests: 300 Questions Explained",
+   "slug": "az-120-practice-tests-300-questions-explained-13054",
+   "status": "published",
+   "views": 12,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "t3m1MCa6OOfNZeHwJlV2aATO",
+   "title": "AI-Empowered Leading SAFe for Government Practice Tests 2026",
+   "slug": "ai-empowered-leading-safe-for-government-practice-tests-2026-87137",
+   "status": "published",
+   "views": 8,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "sIWkwLeylzMJ7SOp3MomUAmT",
+   "title": "School of AI Certified Solutions Architect (Associate)",
+   "slug": "school-of-ai-certified-solutions-architect-associate--27786",
+   "status": "published",
+   "views": 7,
+   "clicks": 1,
+   "ctr": 14.3,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "E_eicwW6atYfPeQ_iJP24GKS",
+   "title": "AB-620 : Microsoft Copilot Studio & Power Automate Exam Prep",
+   "slug": "ab-620-microsoft-copilot-studio-power-automate-exam-prep-81676",
+   "status": "published",
+   "views": 7,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "fl4zTbP6l-QJ6uOXoqAfAH0L",
+   "title": "Pass AWS Security SCS-C03 Fast – 6 Full Practice Exams 2026",
+   "slug": "pass-aws-security-scs-c03-fast-6-full-practice-exams-2026-74623",
+   "status": "published",
+   "views": 6,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "0wUucJ_IcnrkpNa9nSXFYA0u",
+   "title": "PHP Laravel: Build Hotel Booking Management System",
+   "slug": "php-laravel-build-hotel-booking-management-system-87603",
+   "status": "published",
+   "views": 6,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "21_YFTTgs7NHFR-X4gJ36zY-",
+   "title": "Cybersecurity & Ethical Hacking: Master Mock Exams",
+   "slug": "cybersecurity-ethical-hacking-master-mock-exams-94890",
+   "status": "published",
+   "views": 5,
+   "clicks": 3,
+   "ctr": 60,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "4EstQi2oLjdh-ZSJHpQpVbW6",
+   "title": "Data Engineering & Big Data: Master Mock Interviews",
+   "slug": "data-engineering-big-data-master-mock-interviews-70151",
+   "status": "published",
+   "views": 5,
+   "clicks": 2,
+   "ctr": 40,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "BdxfcQQEhx2dSY-6nYmpgXuc",
+   "title": "AI Made Simple for Kids: Fun Learning with Technology",
+   "slug": "ai-made-simple-for-kids-fun-learning-with-technology-22215",
+   "status": "published",
+   "views": 5,
+   "clicks": 1,
+   "ctr": 20,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "GDYk0yKXE7qmZrQiYYHvx-Cp",
+   "title": "AI-103 Azure AI Apps & Agents Developer Practice Test",
+   "slug": "ai-103-azure-ai-apps-agents-developer-practice-test-33387",
+   "status": "published",
+   "views": 5,
+   "clicks": 1,
+   "ctr": 20,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "kj6vBFhjRmyP9iIyYFQ5bDMH",
+   "title": "Kubernetes & Cloud Native: CKA/CKAD Mock Exams",
+   "slug": "kubernetes-cloud-native-cka-ckad-mock-exams-41047",
+   "status": "published",
+   "views": 4,
+   "clicks": 2,
+   "ctr": 50,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "zWrgkFBqHIX1dOW-G5JHjexv",
+   "title": "Design & UX/UI Mastery: Complete Practice Tests",
+   "slug": "design-ux-ui-mastery-complete-practice-tests-13251",
+   "status": "published",
+   "views": 4,
+   "clicks": 2,
+   "ctr": 50,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "bKoyVqV5r4GppoEAQl1hrgxc",
+   "title": "Generative AI Engineering: Master Mock Interviews",
+   "slug": "generative-ai-engineering-master-mock-interviews-20959",
+   "status": "published",
+   "views": 4,
+   "clicks": 1,
+   "ctr": 25,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "U2TispWWSMT53LJgsxEc0V28",
+   "title": "Mobile App Dev Architecture: Master Mock Interviews",
+   "slug": "mobile-app-dev-architecture-master-mock-interviews-82494",
+   "status": "published",
+   "views": 4,
+   "clicks": 1,
+   "ctr": 25,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "3Xl5FfMqG9ryXeRAYIlFITTQ",
+   "title": "Full Stack Web Dev & System Design: Mock Interviews",
+   "slug": "full-stack-web-dev-system-design-mock-interviews-40655",
+   "status": "published",
+   "views": 4,
+   "clicks": 1,
+   "ctr": 25,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "li5koi0lc9jiae0a05cvii",
+   "title": "[TR] Ollama ile Yapay Zeka: Llama, Deepseek, Mistral, QwQ",
+   "slug": "-tr-ollama-ile-yapay-zeka-llama-deepseek-mistral-qwq-29661",
+   "status": "published",
+   "views": 4,
+   "clicks": 1,
+   "ctr": 25,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "c5-DDO-_-g_-NsCCyddIl3X1",
+   "title": "AZ-305 Practice Tests: 300 Questions Explained",
+   "slug": "az-305-practice-tests-300-questions-explained-13383",
+   "status": "published",
+   "views": 4,
+   "clicks": 1,
+   "ctr": 25,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "UZqRm1HE7nlotGw1khiCU6Bx",
+   "title": "IATF 16949:2016 einführen: Schritt für Schritt mit Vorlagen",
+   "slug": "iatf-16949-2016-einf-hren-schritt-f-r-schritt-mit-vorlagen-21354",
+   "status": "published",
+   "views": 4,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "qlawlsjh7rns77558uv2wl",
+   "title": "Cours de Certification Professionnelle en Ingénierie de l’IA",
+   "slug": "cours-de-certification-professionnelle-en-ing-nierie-de-l-ia-15518",
+   "status": "published",
+   "views": 3,
+   "clicks": 1,
+   "ctr": 33.3,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "B4yJPbUPdLnDORAEAwmVwlBV",
+   "title": "AWS Solutions Architect: Real-World Scenario Mock Exams",
+   "slug": "aws-solutions-architect-real-world-scenario-mock-exams-95331",
+   "status": "published",
+   "views": 3,
+   "clicks": 1,
+   "ctr": 33.3,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "0ExWiIYB_aGz0AB9ZLGMkx6h",
+   "title": "AZ-400 Practice Tests: 298 Questions Explained",
+   "slug": "az-400-practice-tests-298-questions-explained-75340",
+   "status": "published",
+   "views": 3,
+   "clicks": 1,
+   "ctr": 33.3,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "PfCKrx8V_HA0P3eahfM5XyyK",
+   "title": "Нейронная революция",
+   "slug": "-91943",
+   "status": "published",
+   "views": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "6JlpA4P-xOWY1nzxyVUqy_fj",
+   "title": "Investment Banking & Corporate Finance: Mock Interviews",
+   "slug": "investment-banking-corporate-finance-mock-interviews-49984",
+   "status": "published",
+   "views": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "7H7kgQqQevFNzLtia55PZ7MZ",
+   "title": "ISO 37000 Lead Auditor Practice Exams: Governance",
+   "slug": "iso-37000-lead-auditor-practice-exams-governance-19989",
+   "status": "published",
+   "views": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "s-oRhtUJprHnLFNAzxoL6wfM",
+   "title": "IBM C1000-187 Practice Test: watsonx Mainframe Modernization",
+   "slug": "ibm-c1000-187-practice-test-watsonx-mainframe-modernization-42673",
+   "status": "published",
+   "views": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "wv8smoR4I7A4NuTM9aNKKUGw",
+   "title": "Comment manifester son succès ?",
+   "slug": "comment-manifester-son-succ-s-33356",
+   "status": "published",
+   "views": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "itMLuNpYoRAF4JOMZNiyd9Tk",
+   "title": "Ultimate HR Generalist: Certified Human Resource Management",
+   "slug": "ultimate-hr-generalist-certified-human-resource-management-22323",
+   "status": "published",
+   "views": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "EdY4Ejv8o9bNxjEPN6IqEKe4",
+   "title": "Game Development & Design: Complete Practice Tests",
+   "slug": "game-development-design-complete-practice-tests-97297",
+   "status": "published",
+   "views": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "W2kUMwUwvplep55gxtfhpzMu",
+   "title": "Standard Customer Support Responses Course",
+   "slug": "standard-customer-support-responses-course-30535",
+   "status": "published",
+   "views": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "RcQnuvXPAliQRLXWF9PE0rIG",
+   "title": "Solidworks : Basic to Industrial Level Certification",
+   "slug": "solidworks-basic-to-industrial-level-certification-16993",
+   "status": "published",
+   "views": 3,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "5n-fyqDbhDLZZETfkIStn7e1",
+   "title": "AB-250 Practice Test Dynamics 365 Contact Center AI Engineer",
+   "slug": "ab-250-practice-test-dynamics-365-contact-center-ai-engineer-56152",
+   "status": "published",
+   "views": 2,
+   "clicks": 1,
+   "ctr": 50,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "wkEULeBLM8ca-mOU-ceWKT4c",
+   "title": "Spark Developer Associate Practice Tests 2026: Databricks",
+   "slug": "spark-developer-associate-practice-tests-2026-databricks-54571",
+   "status": "published",
+   "views": 2,
+   "clicks": 1,
+   "ctr": 50,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "-OU4cZcpYGBuH9zfXHShvKjA",
+   "title": "AWS AI Practitioner AIF-C01 Exam [Mock Test 2026]",
+   "slug": "aws-ai-practitioner-aif-c01-exam-mock-test-2026-19727",
+   "status": "published",
+   "views": 2,
+   "clicks": 1,
+   "ctr": 50,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "9ff57hKICWrRVqIv_w9hwBqc",
+   "title": "SC-100 Practice Tests 2027: Cybersecurity Architect",
+   "slug": "sc-100-practice-tests-2027-cybersecurity-architect-47192",
+   "status": "published",
+   "views": 2,
+   "clicks": 1,
+   "ctr": 50,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "Rb_rpG3LmYMkAViyeHuLbOJ9",
+   "title": "DP-750 Practice Tests 2027: Azure Databricks Data Engineer",
+   "slug": "dp-750-practice-tests-2027-azure-databricks-data-engineer-35713",
+   "status": "published",
+   "views": 2,
+   "clicks": 1,
+   "ctr": 50,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "bMqY3yUlO3XiY2hKxWTpbihw",
+   "title": "Excel Basics for Beginners: Real-World Practice Tests",
+   "slug": "excel-basics-for-beginners-real-world-practice-tests-53168",
+   "status": "published",
+   "views": 2,
+   "clicks": 1,
+   "ctr": 50,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "rlGmIIiS1AshAGjh10cwWefK",
+   "title": "Terraform Associate 004 Practice Tests 2027: HashiCorp",
+   "slug": "terraform-associate-004-practice-tests-2027-hashicorp-99758",
+   "status": "published",
+   "views": 2,
+   "clicks": 1,
+   "ctr": 50,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "PvugV8DgjqBgdV0Zzbw9kSIG",
+   "title": "DP-750 Practice Tests: 299 Questions Explained",
+   "slug": "dp-750-practice-tests-299-questions-explained-15238",
+   "status": "published",
+   "views": 2,
+   "clicks": 1,
+   "ctr": 50,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "32ihacnckdub892jq5d2ua",
+   "title": "[ES] IA Full-Stack con Ollama: Llama, Deepseek, Mistral, QwQ",
+   "slug": "-es-ia-full-stack-con-ollama-llama-deepseek-mistral-qwq-14368",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "0tndzt9yputgl54qaiusq1",
+   "title": "[FR] IA Full-Stack avec Ollama : Llama, Deepseek, Mistral",
+   "slug": "-fr-ia-full-stack-avec-ollama-llama-deepseek-mistral-49168",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "3ZZaJAXD8QnPWJgyqmwBnV2z",
+   "title": "Product Management: Agile, Metrics & Strategy Mock Exams",
+   "slug": "product-management-agile-metrics-strategy-mock-exams-34617",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "-KILZ98Z5DD33MI-cs6kC2ut",
+   "title": "AI Engineering Practice Tests [2026]",
+   "slug": "ai-engineering-practice-tests-2026-33829",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "Io68y2H4_J_-IJ1YBHNjMdf0",
+   "title": "Ultimate General Knowledge & Aptitude Mega Quiz 2026",
+   "slug": "ultimate-general-knowledge-aptitude-mega-quiz-2026-70444",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "yOMe9eBC6HOm9ehwXYZQ1Ifu",
+   "title": "Supply Chain & Operations: Master Mock Exams",
+   "slug": "supply-chain-operations-master-mock-exams-66734",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "CafPenDJrSmQ1x77mYfKuuRb",
+   "title": "Data Analytics & Power BI: Master Mock Exams",
+   "slug": "data-analytics-power-bi-master-mock-exams-57784",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "kvx7r1vd37x2qv895j2z8",
+   "title": "YouTube Automation Guide For Beginners: Earn Passive Income",
+   "slug": "youtube-automation-guide-for-beginners-earn-passive-income-88636",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "kKpDFeCQvaKB8H_d03MjxLkk",
+   "title": "QA Automation & SDET: Master Technical Interviews",
+   "slug": "qa-automation-sdet-master-technical-interviews-97022",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "0c2ww2x90c5ouz5mmslxi7",
+   "title": "[FR] Méga Classe IA & Python : 300+ Projets Pratiques",
+   "slug": "-fr-m-ga-classe-ia-python-300-projets-pratiques-51161",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "OeamAQxUOkIvBxNtlf7DFqGv",
+   "title": "7-Day Practical AI Bootcamp: Build AI Apps, RAG, and Agents",
+   "slug": "7-day-practical-ai-bootcamp-build-ai-apps-rag-and-agents-87600",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "_tixwPisMifsOmlRahaG2Xz5",
+   "title": "Accounting & Bookkeeping: Complete Financial Practice Tests",
+   "slug": "accounting-bookkeeping-complete-financial-practice-tests-15911",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "Ezajdyp3e9mkNzrH6QFxlkQc",
+   "title": "GCP Professional Cloud Architect: Real-World Mock Exams",
+   "slug": "gcp-professional-cloud-architect-real-world-mock-exams-39209",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "kqg4TZZQZFoSUTvY9p1MRHfM",
+   "title": "Java Enterprise & Spring Boot: Master Mock Interviews",
+   "slug": "java-enterprise-spring-boot-master-mock-interviews-44416",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "O63lLZJC6Ou4psKp97SFv9MY",
+   "title": "Microsoft 365 AB-900 Practice Tests | 500+ Questions",
+   "slug": "microsoft-365-ab-900-practice-tests-500-questions-18902",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "v9ytgi4ttdnjxnvv3txtuk",
+   "title": "[FR] DeepSeek R1 IA: 25 projets concrets en IA pour débutant",
+   "slug": "-fr-deepseek-r1-ia-25-projets-concrets-en-ia-pour-d-butant-94757",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "BI33YPlN4pnmFvnao4oq9OeM",
+   "title": "Midjourney Masterclass: Complete AI Art & Prompt Engineering",
+   "slug": "midjourney-masterclass-complete-ai-art-prompt-engineering-99754",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "cfd5au6uvhcet7704ntv5a",
+   "title": "[ES] Ciberseguridad 101: Fundamentos para Principiantes",
+   "slug": "-es-ciberseguridad-101-fundamentos-para-principiantes-37733",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "hS9GI4rGr9uUzOnuwKegTPVt",
+   "title": "COBOL Programming: From Hello World to Mainframe Mastery",
+   "slug": "cobol-programming-from-hello-world-to-mainframe-mastery-11949",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "RKd0PhiX2ENOlrgwACUAi4-w",
+   "title": "The HTML5 Course: Basic to Advanced",
+   "slug": "the-html5-course-basic-to-advanced-42591",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "LeswkJDoiV_uJSSPbBE4b9pl",
+   "title": "Salesforce Admin & Developer: Master Mock Exams",
+   "slug": "salesforce-admin-developer-master-mock-exams-94036",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "h0hx3q0l2oki3l33lmavek",
+   "title": "[FR] Cours de Certification Ingénieur Associé en IA",
+   "slug": "-fr-cours-de-certification-ing-nieur-associ-en-ia-78772",
+   "status": "published",
+   "views": 2,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "yxOgrnQhtTG5khIA1RzOpVbz",
+   "title": "AWS DevOps Engineer Professional DOP-C02 [Test 2026]",
+   "slug": "aws-devops-engineer-professional-dop-c02-test-2026-88410",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "qS-dG3Jb56Gc2QiH3nMvsfFL",
+   "title": "SnowPro: MLOps Engineer (MLA-C01) — 1500 Exam Questions",
+   "slug": "snowpro-mlops-engineer-mla-c01-1500-exam-questions-76680",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "3VXYzRypHi6IAUxyG-Y6WxJP",
+   "title": "AWS SAP-C03 Solutions Architect Professional Practice Tests",
+   "slug": "aws-sap-c03-solutions-architect-professional-practice-tests-88025",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "EtahRrpFjWOGqEi6mhSKSeOj",
+   "title": "SC-500 Practice Tests: 299 Questions Explained",
+   "slug": "sc-500-practice-tests-299-questions-explained-69594",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "F0hPxXWNzSVqF50SKjnUM91E",
+   "title": "AIP-C01 AWS Certified Generative AI Developer Practice Tests",
+   "slug": "aip-c01-aws-certified-generative-ai-developer-practice-tests-13787",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "fB_mmnpBEicLoBL0Jl1QNSxV",
+   "title": "DP-300 Practice Tests: 294 Questions Explained",
+   "slug": "dp-300-practice-tests-294-questions-explained-90358",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "V-bX3gzGRSpnaLzf2586lmEx",
+   "title": "ISC2 AI Security Certification Practice Tests December 2026",
+   "slug": "isc2-ai-security-certification-practice-tests-december-2026-89481",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "-i6RyA__QSE_xl6gzdpg5rQK",
+   "title": "Microsoft Excel Masterclass: From Beginner to Advanced",
+   "slug": "microsoft-excel-masterclass-from-beginner-to-advanced-21895",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "8pcuVpp5mXyBfxD-dM2Yk35x",
+   "title": "AI-103 Practice Tests: 297 Questions Explained",
+   "slug": "ai-103-practice-tests-297-questions-explained-89609",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "JYrhD8B4PfZUysR4U7WZSWvs",
+   "title": "AI Testing Assessment: ML, LLM and AI Safety Practice Test",
+   "slug": "ai-testing-assessment-ml-llm-and-ai-safety-practice-test-52049",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "6XvV-lh6t2CL16NuLLC5g9n3",
+   "title": "Security+ SY0-801 Practice Tests: 288 Questions Explained",
+   "slug": "security-sy0-801-practice-tests-288-questions-explained-47838",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "cETR83khxZfqN6u7zltM6oIX",
+   "title": "CCNA 200-301 v2.0 Practice Tests 2027: Cisco",
+   "slug": "ccna-200-301-v2-0-practice-tests-2027-cisco-80679",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "wunkyeBg_rdZn72dAHz3Xc1k",
+   "title": "OpenSpec: Spec-Driven Development for AI Coding Assistants",
+   "slug": "openspec-spec-driven-development-for-ai-coding-assistants-95201",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "JYK2ULyt40gY4XyfKwLu3ZVp",
+   "title": "Google Cloud DevOps Engineer Practice Tests 2026",
+   "slug": "google-cloud-devops-engineer-practice-tests-2026-92363",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "BA_Amqhb6tzc-2bshJI9MlV4",
+   "title": "PHP CodeIgniter 4: Build Coffee Shop Management System 2025",
+   "slug": "php-codeigniter-4-build-coffee-shop-management-system-2025-37531",
+   "status": "published",
+   "views": 1,
+   "clicks": 1,
+   "ctr": 100,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "ydX5G1PrhTTXG_HFo3J1s5kF",
+   "title": "Selenium PYTHON : (Basic, Advance, Framework)",
+   "slug": "selenium-python-basic-advance-framework--21008",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "Hwn9T2xtVVwlIdKKbTMTeByA",
+   "title": "ChatGPT & Midjourney: Go VIRAL on Youtube & TikTok with AI",
+   "slug": "chatgpt-midjourney-go-viral-on-youtube-tiktok-with-ai-75667",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "uwYiMa3UMXdb-ZLj3dDkjLjx",
+   "title": "Ageless Mind: The Science of Brain Health, Memory Longevity",
+   "slug": "ageless-mind-the-science-of-brain-health-memory-longevity-40086",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "e9eYU11Jfw35qI9QCBBGfVag",
+   "title": "Speak English with Confidence تحدث الإنجليزية بثقة",
+   "slug": "speak-english-with-confidence-80706",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "h507l7ib5bu8sn9y921p89",
+   "title": "Master Python Web Scraping & Automation using BS4 & Selenium",
+   "slug": "master-python-web-scraping-automation-using-bs4-selenium-73060",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "_OpauklY-HsLNYiA9lZabKD_",
+   "title": "Write Like a Human: Business Emails that Win Replies",
+   "slug": "write-like-a-human-business-emails-that-win-replies-39830",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "6bkU5abDOwl1QGKnZlInpDoD",
+   "title": "Cloud Computing & DevOps: Complete Certification Practice",
+   "slug": "cloud-computing-devops-complete-certification-practice-18364",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "h34k4pmkpsdvac07pbax9q",
+   "title": "Superhumain – Investir en soi en apprenant en continu",
+   "slug": "superhumain-investir-en-soi-en-apprenant-en-continu-31439",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "pOdPA-btR740QumiU9cJmYFN",
+   "title": "AZ-700 Microsoft Azure Network Engineer Practice Test",
+   "slug": "az-700-microsoft-azure-network-engineer-practice-test-62960",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "2CueyKA2BO2UUqFi8tsn6RaJ",
+   "title": "Attention & Energy Management for High Performance",
+   "slug": "attention-energy-management-for-high-performance-42018",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "x4doYRaALIIzjWPFzBGYPUIX",
+   "title": "Basics of Scalping in Forex, Crypto and Stocks for Beginners",
+   "slug": "basics-of-scalping-in-forex-crypto-and-stocks-for-beginners-69952",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "ppgJYVtvrZa_MSNM69WA08Ya",
+   "title": "CEO Playbook: Generative AI Strategy and Execution",
+   "slug": "ceo-playbook-generative-ai-strategy-and-execution-94407",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "YZjYDOWCCvrYxlKzZm7evn_7",
+   "title": "The Complete ChatGPT for Excel  Guide",
+   "slug": "the-complete-chatgpt-for-excel-guide-23136",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "g0sUvTb7ED2ZuzAnqEepfEYo",
+   "title": "Docker for SDET & QA: Build, Test & Automate with Containers",
+   "slug": "docker-for-sdet-qa-build-test-automate-with-containers-69101",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "20GjTgTwqsnCmrV6PT3WNNvS",
+   "title": "AWS Data Engineer Associate DEA-C01 Practice Exams 2026",
+   "slug": "aws-data-engineer-associate-dea-c01-practice-exams-2026-81365",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "fSnvKod0WKa_jY_Qq3oC89l3",
+   "title": "Premiere Pro Masterclass: Beginner to Advanced Video Editing",
+   "slug": "premiere-pro-masterclass-beginner-to-advanced-video-editing-97161",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "yKuA4kkdN7JNrKJ4KVIJhnEX",
+   "title": "Master Linux Automation: Python + Bash",
+   "slug": "master-linux-automation-python-bash-15873",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "3PTr4Eu59kwPPXVZDo8HjWkX",
+   "title": "Emotional Intelligence for Real Life: Build Confidence, Calm",
+   "slug": "emotional-intelligence-for-real-life-build-confidence-calm-78604",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "7atgo5oche4jajnyli0u2",
+   "title": "AutoCAD Electrical 2025: Tutorials, Exercises & Projects",
+   "slug": "autocad-electrical-2025-tutorials-exercises-projects-86434",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "Jl15ihjtn8gyHSdUPo9HzD4Z",
+   "title": "Jira Agile Fundamentals: Build Strong Agile Basics",
+   "slug": "jira-agile-fundamentals-build-strong-agile-basics-91233",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "h8BJjPZR5AwSdNE_uEsoF0QF",
+   "title": "Fortinet NSE 4 - FortiOS 7.6 Administrator Practice Tests",
+   "slug": "fortinet-nse-4-fortios-7-6-administrator-practice-tests-61527",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "X0vwbJxuIeI-qj4kMgwIaJJ8",
+   "title": "Google Cloud Security Engineer: 6 Practice Exams",
+   "slug": "google-cloud-security-engineer-6-practice-exams-56363",
+   "status": "published",
+   "views": 1,
+   "clicks": 0,
+   "ctr": 0,
+   "member_clicks": 0
+  }
+ ]
 }

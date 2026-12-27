@@ -1,425 +1,1007 @@
 {
-"available": true,
-"items": [
-{
-"course_id": "bSFc9mSJzbNLcqX-6HI7_Wio",
-"title": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
-"views": 59,
-"clicks": 7,
-"member_clicks": 1
-},
-{
-"course_id": "8hpgj7usctdms8lwznmf9k",
-"title": "NCA-GENL: NVIDIA-Certified Generative AI LLMs Specialization",
-"views": 9,
-"clicks": 7,
-"member_clicks": 5
-},
-{
-"course_id": "61sQxpYTe4phEIuiPVX3j3e8",
-"title": "Hacking Windows with Python from Scratch (2024)",
-"views": 9,
-"clicks": 7,
-"member_clicks": 1
-},
-{
-"course_id": "yOrOwFSb34_gixwJ6bNJr-Xf",
-"title": "AI Engineering 2027: Build 28 Real-World AI Applications",
-"views": 12,
-"clicks": 6,
-"member_clicks": 1
-},
-{
-"course_id": "E_4NFajJweznECuPb2ME2aqb",
-"title": "LPIC-1 102-500 Practice Tests: 200 Questions Explained",
-"views": 10,
-"clicks": 6,
-"member_clicks": 0
-},
-{
-"course_id": "6gq0AUcQy-aEX_kYDcFVZrkz",
-"title": "M5StickC Plus2 Cyber Security Magic Toolkit for ESP32 IoT",
-"views": 7,
-"clicks": 6,
-"member_clicks": 6
-},
-{
-"course_id": "3lvyVc1s7zH-ru7rCGAFBXet",
-"title": "CLAUDE COWORK MASTERCLASS for Professional+Claude AI No Code",
-"views": 58,
-"clicks": 5,
-"member_clicks": 3
-},
-{
-"course_id": "fimqiz3s4hn3jepde38h28",
-"title": "NVIDIA-Certified Professional: AI Infrastructure (NCP-AII)",
-"views": 35,
-"clicks": 5,
-"member_clicks": 4
-},
-{
-"course_id": "yda4WNFYsNYsTVjB78sFtXB8",
-"title": "Microprocessor 8086 Full course : Beginer to Expert [32 Hr]",
-"views": 35,
-"clicks": 5,
-"member_clicks": 1
-},
-{
-"course_id": "4gc4xzi15t8du2t24qen97",
-"title": "NCA‑AIIO NVIDIA‑Certified Associate: AI Infrastructure & Ops",
-"views": 34,
-"clicks": 5,
-"member_clicks": 3
-},
-{
-"course_id": "qS-dG3Jb56Gc2QiH3nMvsfFL",
-"title": "SnowPro: MLOps Engineer (MLA-C01) — 1500 Exam Questions",
-"views": 33,
-"clicks": 5,
-"member_clicks": 0
-},
-{
-"course_id": "f6hK6NiHCxayT_o7YB3KnHPK",
-"title": "AI Governance, Ethics & Risk Management: Corporate Blueprint",
-"views": 29,
-"clicks": 5,
-"member_clicks": 2
-},
-{
-"course_id": "bv5XadGUYCOdMIjqq4Mhj-ME",
-"title": "Claude AI Masterclass 2026: Build, Automate & Scale with AI",
-"views": 27,
-"clicks": 5,
-"member_clicks": 2
-},
-{
-"course_id": "kj6vBFhjRmyP9iIyYFQ5bDMH",
-"title": "Kubernetes & Cloud Native: CKA/CKAD Mock Exams",
-"views": 24,
-"clicks": 5,
-"member_clicks": 1
-},
-{
-"course_id": "kFW9V2-14ZaFp5agt5vvqfW2",
-"title": "QA Automation Testing: Selenium, Cypress & API Exams",
-"views": 20,
-"clicks": 5,
-"member_clicks": 0
-},
-{
-"course_id": "dohEZl2fsHWRYhwhN-S4-OqP",
-"title": "Google Ads Mastery: From Beginner to Advanced",
-"views": 18,
-"clicks": 5,
-"member_clicks": 1
-},
-{
-"course_id": "yzrwgx3d1nej033kakuqmj",
-"title": "Scripting and Advanced Development in the Servicenow",
-"views": 17,
-"clicks": 5,
-"member_clicks": 3
-},
-{
-"course_id": "IPj6oMiVT8IFrX5vjqVSHKxW",
-"title": "AI Programming with Python: From Beginner to Advanced",
-"views": 17,
-"clicks": 5,
-"member_clicks": 1
-},
-{
-"course_id": "AWwwhvNYisbencZpDP0D0TTk",
-"title": "BUILD 10 AI AGENTS+Copilot Studio Agent AI for Professionals",
-"views": 12,
-"clicks": 5,
-"member_clicks": 1
-},
-{
-"course_id": "WpDghW7-oVScc68Be6p2Gf8C",
-"title": "Certified Master in Agentic AI: A 52-Week Applied Program",
-"views": 12,
-"clicks": 5,
-"member_clicks": 0
-},
-{
-"course_id": "OygsnpubdK0LUhukiXPr8yuQ",
-"title": "Learn German Language: German Grammar for A1-A2",
-"views": 10,
-"clicks": 5,
-"member_clicks": 3
-},
-{
-"course_id": "RQLhP-TO5dZHxZVZhLPNhxwO",
-"title": "NCP-AIO NVIDIA AI Operations Professional Practice Tests",
-"views": 4,
-"clicks": 5,
-"member_clicks": 5
-},
-{
-"course_id": "qNPgdndxtEgdHq3Q7eKaYxnt",
-"title": "Prompt to Profit: AI Social Media Content & Monetisation",
-"views": 99,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "txEE-vHVuZomRK9BKRt36a-X",
-"title": "AI Evaluation and Testing Practice Tests [2026]",
-"views": 63,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "vF6uAs9SUCQ9jOj1AT-sSoim",
-"title": "Build a Windows Server 2025 Home Lab from Scratch",
-"views": 38,
-"clicks": 4,
-"member_clicks": 1
-},
-{
-"course_id": "kwJcBiAI4WWwoeBDGk6y7yn-",
-"title": "Complete Data Science with Python: Zero to Pro Bootcamp",
-"views": 36,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "zllv7h1382pb3eyhotqqhr",
-"title": "Complete MySQL Bootcamp: Learn SQL Step by Step",
-"views": 34,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "9nNfiZ09NOF23nu7609wFOtE",
-"title": "Build AI Agents with Google ADK",
-"views": 33,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "5n-fyqDbhDLZZETfkIStn7e1",
-"title": "AB-250 Practice Test Dynamics 365 Contact Center AI Engineer",
-"views": 29,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "tGWoxMEmk1Ux3k1o4TkUeBkR",
-"title": "LLMs and AI Chatbots: How and Why They Work the Way They Do",
-"views": 26,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "mmB0VuUblnNHZ8XJS_3tUeR3",
-"title": "Complete Salesforce Administrator Masterclass Training 2026",
-"views": 25,
-"clicks": 4,
-"member_clicks": 1
-},
-{
-"course_id": "cnVjlvIKNN5mlqnfOtAAv0gK",
-"title": "AZ-802 Practice Tests Set 2: 298 Questions Explained",
-"views": 25,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "Z_Vg2pvfpOgHd_jP811HTC5H",
-"title": "Complete Node.js Developer 2026: APIs, Projects & Deployment",
-"views": 22,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "mDcmM4pqL7PFooRuUoQR2urS",
-"title": "AI-103 Practice Tests 2026: Azure AI Apps & Agents Developer",
-"views": 20,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "rtjOX0B75wfubPOsF14S18Oh",
-"title": "Defense Cybersecurity & IT Architecture",
-"views": 19,
-"clicks": 4,
-"member_clicks": 1
-},
-{
-"course_id": "52_foBLHSnVH5Ar5sD6MHap5",
-"title": "Python 103: Data Visualization with Python 2027",
-"views": 19,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "LIAY6-fF183B_y2MWQAO6JDu",
-"title": "Mastering MySQL: From Beginner to Advanced",
-"views": 17,
-"clicks": 4,
-"member_clicks": 1
-},
-{
-"course_id": "cEWViL5AtO3TwjzdCf2G23BD",
-"title": "NCP-AAI NVIDIA Agentic AI Professional Practice Tests",
-"views": 16,
-"clicks": 4,
-"member_clicks": 4
-},
-{
-"course_id": "-i6RyA__QSE_xl6gzdpg5rQK",
-"title": "Microsoft Excel Masterclass: From Beginner to Advanced",
-"views": 16,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "21_YFTTgs7NHFR-X4gJ36zY-",
-"title": "Cybersecurity & Ethical Hacking: Master Mock Exams",
-"views": 13,
-"clicks": 4,
-"member_clicks": 1
-},
-{
-"course_id": "fOjb97NJUogR43FbnLurAaHB",
-"title": "AI Supply Chain Security: Models, Data, Tools and Vendors",
-"views": 13,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "DO0M92Jx1Ns9M8h1u8NAAVP0",
-"title": "Mastering Azure DevOps: From Beginner to Advanced",
-"views": 12,
-"clicks": 4,
-"member_clicks": 1
-},
-{
-"course_id": "zQTlSXbf_l814B_MKXcuKxgc",
-"title": "AI PROMPT ENGINEERING: Generative AI + ChatGPT",
-"views": 12,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "xoHUgvx9O-c7zp6JvlWM4Ab_",
-"title": "Machine Learning, AI & Neural Networks: A Complete Course",
-"views": 12,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "LMaNGqBrljQp85VHZ7ahWXqU",
-"title": "The Complete React JS Developer: From Zero to Deployment",
-"views": 11,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "ESSJLoPcfv8oWX-ayZK_P2kg",
-"title": "WiFi Hacking & Wireless Penetration Testing with Kali Linux",
-"views": 10,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "2POoOlVoL-MmT33T0kFN9zdD",
-"title": "DP-900 Practice Tests 2026 Microsoft Azure Data Fundamentals",
-"views": 9,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "BxMLVGHY7dbA9WzAcgeBR4v7",
-"title": "Python Business Reporting and Dashboard Automation",
-"views": 8,
-"clicks": 4,
-"member_clicks": 1
-},
-{
-"course_id": "riUWYbsEFEt92L1r80TT9_vQ",
-"title": "Learn German: 800 Real-Life Conversations - Deutsch Lernen",
-"views": 8,
-"clicks": 4,
-"member_clicks": 1
-},
-{
-"course_id": "CuYjSktIBuXPtyAJWdVFCINU",
-"title": "AI Agent Engineer",
-"views": 7,
-"clicks": 4,
-"member_clicks": 1
-},
-{
-"course_id": "GdMF1UqrU_HDcKuL0OiL30LO",
-"title": "Python Web Scraping: Build a Complete Web Scraping Toolkit",
-"views": 6,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "emjrp5o4qvjycrr6fvv1x8",
-"title": "Complete JavaScript Programming: From Novice to Expert",
-"views": 6,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "mBZxbmD_WJNWdxQ09Jd8tixf",
-"title": "AI Agents with Python: Beginner to Production",
-"views": 2,
-"clicks": 4,
-"member_clicks": 0
-},
-{
-"course_id": "K_uJN2SkBNFTTWEPDYWIzYcO",
-"title": "How to Speak with Impact: Listen, Clarify and Connect",
-"views": 192,
-"clicks": 3,
-"member_clicks": 0
-},
-{
-"course_id": "JDw8qO2kdMD4AbBD8kW-QO8w",
-"title": "SC-401 Practice Tests: 294 Questions Explained",
-"views": 121,
-"clicks": 3,
-"member_clicks": 0
-},
-{
-"course_id": "fdzJ6v9ByPbpJuOZMOtj3ScI",
-"title": "Linux Bash Shell Scripting Incl. AWK, SED and 10+ Projects",
-"views": 57,
-"clicks": 3,
-"member_clicks": 2
-},
-{
-"course_id": "eRcWau0YJfDUtafBxKWM3g9d",
-"title": "Marketing Psychology Mastery: Digital Persuasion & Behavior",
-"views": 45,
-"clicks": 3,
-"member_clicks": 0
-},
-{
-"course_id": "6GO7gnhQX_pY4ObXk7bt4bjP",
-"title": "CompTIA Security+ SY0-801 (V8) Practice Tests",
-"views": 43,
-"clicks": 3,
-"member_clicks": 0
-},
-{
-"course_id": "VtloQJJa1Z2tbFMZbU2pVlCq",
-"title": "Mastering SEO: From Beginner to Pro in Digital Marketing",
-"views": 32,
-"clicks": 3,
-"member_clicks": 2
-},
-{
-"course_id": "7H0BHOHPBEUqVuSlQu5UuaJf",
-"title": "Microsoft Power BI (PL-300): Certification Practice Tests",
-"views": 31,
-"clicks": 3,
-"member_clicks": 1
-}
-]
+ "available": true,
+ "range": null,
+ "days": 30,
+ "items": [
+  {
+   "course_id": "bSFc9mSJzbNLcqX-6HI7_Wio",
+   "title": "AI Chatbot Testing for QA : Build a Complete Test Strategy",
+   "slug": "ai-chatbot-testing-for-qa-build-a-complete-test-strategy-39332",
+   "status": "published",
+   "views": 59,
+   "clicks": 7,
+   "ctr": 11.9,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "8hpgj7usctdms8lwznmf9k",
+   "title": "NCA-GENL: NVIDIA-Certified Generative AI LLMs Specialization",
+   "slug": "nca-genl-nvidia-certified-generative-ai-llms-specialization-71933",
+   "status": "published",
+   "views": 9,
+   "clicks": 7,
+   "ctr": 77.8,
+   "member_clicks": 5
+  },
+  {
+   "course_id": "61sQxpYTe4phEIuiPVX3j3e8",
+   "title": "Hacking Windows with Python from Scratch (2024)",
+   "slug": "hacking-windows-with-python-from-scratch-2024-17062",
+   "status": "published",
+   "views": 9,
+   "clicks": 7,
+   "ctr": 77.8,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "yOrOwFSb34_gixwJ6bNJr-Xf",
+   "title": "AI Engineering 2027: Build 28 Real-World AI Applications",
+   "slug": "ai-engineering-2027-build-28-real-world-ai-applications-13127",
+   "status": "published",
+   "views": 12,
+   "clicks": 6,
+   "ctr": 50,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "E_4NFajJweznECuPb2ME2aqb",
+   "title": "LPIC-1 102-500 Practice Tests: 200 Questions Explained",
+   "slug": "lpic-1-102-500-practice-tests-200-questions-explained-59263",
+   "status": "published",
+   "views": 10,
+   "clicks": 6,
+   "ctr": 60,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "6gq0AUcQy-aEX_kYDcFVZrkz",
+   "title": "M5StickC Plus2 Cyber Security Magic Toolkit for ESP32 IoT",
+   "slug": "m5stickc-plus2-cyber-security-magic-toolkit-for-esp32-iot-53072",
+   "status": "published",
+   "views": 7,
+   "clicks": 6,
+   "ctr": 85.7,
+   "member_clicks": 6
+  },
+  {
+   "course_id": "XEToR5msx3RsJ06Mf-fi1ZRZ",
+   "title": "Industrie 4.0 & 5.0 : Guide Complet de l'Usine du Futur",
+   "slug": "industrie-4-0-5-0-guide-complet-de-l-usine-du-futur-92603",
+   "status": "published",
+   "views": 3,
+   "clicks": 6,
+   "ctr": 200,
+   "member_clicks": 6
+  },
+  {
+   "course_id": "3lvyVc1s7zH-ru7rCGAFBXet",
+   "title": "CLAUDE COWORK MASTERCLASS for Professional+Claude AI No Code",
+   "slug": "claude-cowork-masterclass-for-professional-claude-ai-no-code-77792",
+   "status": "published",
+   "views": 58,
+   "clicks": 5,
+   "ctr": 8.6,
+   "member_clicks": 3
+  },
+  {
+   "course_id": "fimqiz3s4hn3jepde38h28",
+   "title": "NVIDIA-Certified Professional: AI Infrastructure (NCP-AII)",
+   "slug": "nvidia-certified-professional-ai-infrastructure-ncp-aii--34991",
+   "status": "published",
+   "views": 35,
+   "clicks": 5,
+   "ctr": 14.3,
+   "member_clicks": 4
+  },
+  {
+   "course_id": "yda4WNFYsNYsTVjB78sFtXB8",
+   "title": "Microprocessor 8086 Full course : Beginer to Expert [32 Hr]",
+   "slug": "microprocessor-8086-full-course-beginer-to-expert-32-hr-91221",
+   "status": "published",
+   "views": 35,
+   "clicks": 5,
+   "ctr": 14.3,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "4gc4xzi15t8du2t24qen97",
+   "title": "NCA‑AIIO NVIDIA‑Certified Associate: AI Infrastructure & Ops",
+   "slug": "nca-aiio-nvidia-certified-associate-ai-infrastructure-ops-90576",
+   "status": "published",
+   "views": 34,
+   "clicks": 5,
+   "ctr": 14.7,
+   "member_clicks": 3
+  },
+  {
+   "course_id": "qS-dG3Jb56Gc2QiH3nMvsfFL",
+   "title": "SnowPro: MLOps Engineer (MLA-C01) — 1500 Exam Questions",
+   "slug": "snowpro-mlops-engineer-mla-c01-1500-exam-questions-76680",
+   "status": "published",
+   "views": 33,
+   "clicks": 5,
+   "ctr": 15.2,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "f6hK6NiHCxayT_o7YB3KnHPK",
+   "title": "AI Governance, Ethics & Risk Management: Corporate Blueprint",
+   "slug": "ai-governance-ethics-risk-management-corporate-blueprint-49111",
+   "status": "published",
+   "views": 29,
+   "clicks": 5,
+   "ctr": 17.2,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "bv5XadGUYCOdMIjqq4Mhj-ME",
+   "title": "Claude AI Masterclass 2026: Build, Automate & Scale with AI",
+   "slug": "claude-ai-masterclass-2026-build-automate-scale-with-ai-84991",
+   "status": "published",
+   "views": 27,
+   "clicks": 5,
+   "ctr": 18.5,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "kj6vBFhjRmyP9iIyYFQ5bDMH",
+   "title": "Kubernetes & Cloud Native: CKA/CKAD Mock Exams",
+   "slug": "kubernetes-cloud-native-cka-ckad-mock-exams-41047",
+   "status": "published",
+   "views": 24,
+   "clicks": 5,
+   "ctr": 20.8,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "kFW9V2-14ZaFp5agt5vvqfW2",
+   "title": "QA Automation Testing: Selenium, Cypress & API Exams",
+   "slug": "qa-automation-testing-selenium-cypress-api-exams-19111",
+   "status": "published",
+   "views": 20,
+   "clicks": 5,
+   "ctr": 25,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "dohEZl2fsHWRYhwhN-S4-OqP",
+   "title": "Google Ads Mastery: From Beginner to Advanced",
+   "slug": "google-ads-mastery-from-beginner-to-advanced-94153",
+   "status": "published",
+   "views": 18,
+   "clicks": 5,
+   "ctr": 27.8,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "yzrwgx3d1nej033kakuqmj",
+   "title": "Scripting and Advanced Development in the Servicenow",
+   "slug": "scripting-and-advanced-development-in-the-servicenow-39563",
+   "status": "published",
+   "views": 17,
+   "clicks": 5,
+   "ctr": 29.4,
+   "member_clicks": 3
+  },
+  {
+   "course_id": "IPj6oMiVT8IFrX5vjqVSHKxW",
+   "title": "AI Programming with Python: From Beginner to Advanced",
+   "slug": "ai-programming-with-python-from-beginner-to-advanced-51978",
+   "status": "published",
+   "views": 17,
+   "clicks": 5,
+   "ctr": 29.4,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "AWwwhvNYisbencZpDP0D0TTk",
+   "title": "BUILD 10 AI AGENTS+Copilot Studio Agent AI for Professionals",
+   "slug": "build-10-ai-agents-copilot-studio-agent-ai-for-professionals-48886",
+   "status": "published",
+   "views": 12,
+   "clicks": 5,
+   "ctr": 41.7,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "WpDghW7-oVScc68Be6p2Gf8C",
+   "title": "Certified Master in Agentic AI: A 52-Week Applied Program",
+   "slug": "certified-master-in-agentic-ai-a-52-week-applied-program-52677",
+   "status": "published",
+   "views": 12,
+   "clicks": 5,
+   "ctr": 41.7,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "OygsnpubdK0LUhukiXPr8yuQ",
+   "title": "Learn German Language: German Grammar for A1-A2",
+   "slug": "learn-german-language-german-grammar-for-a1-a2-34881",
+   "status": "published",
+   "views": 10,
+   "clicks": 5,
+   "ctr": 50,
+   "member_clicks": 3
+  },
+  {
+   "course_id": "RQLhP-TO5dZHxZVZhLPNhxwO",
+   "title": "NCP-AIO NVIDIA AI Operations Professional Practice Tests",
+   "slug": "ncp-aio-nvidia-ai-operations-professional-practice-tests-97160",
+   "status": "published",
+   "views": 4,
+   "clicks": 5,
+   "ctr": 125,
+   "member_clicks": 5
+  },
+  {
+   "course_id": "qNPgdndxtEgdHq3Q7eKaYxnt",
+   "title": "Prompt to Profit: AI Social Media Content & Monetisation",
+   "slug": "prompt-to-profit-ai-social-media-content-monetisation-88903",
+   "status": "published",
+   "views": 99,
+   "clicks": 4,
+   "ctr": 4,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "txEE-vHVuZomRK9BKRt36a-X",
+   "title": "AI Evaluation and Testing Practice Tests [2026]",
+   "slug": "ai-evaluation-and-testing-practice-tests-2026-73792",
+   "status": "published",
+   "views": 63,
+   "clicks": 4,
+   "ctr": 6.3,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "vF6uAs9SUCQ9jOj1AT-sSoim",
+   "title": "Build a Windows Server 2025 Home Lab from Scratch",
+   "slug": "build-a-windows-server-2025-home-lab-from-scratch-11608",
+   "status": "published",
+   "views": 38,
+   "clicks": 4,
+   "ctr": 10.5,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "kwJcBiAI4WWwoeBDGk6y7yn-",
+   "title": "Complete Data Science with Python: Zero to Pro Bootcamp",
+   "slug": "complete-data-science-with-python-zero-to-pro-bootcamp-15139",
+   "status": "published",
+   "views": 36,
+   "clicks": 4,
+   "ctr": 11.1,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "zllv7h1382pb3eyhotqqhr",
+   "title": "Complete MySQL Bootcamp: Learn SQL Step by Step",
+   "slug": "complete-mysql-bootcamp-learn-sql-step-by-step-77325",
+   "status": "published",
+   "views": 34,
+   "clicks": 4,
+   "ctr": 11.8,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "9nNfiZ09NOF23nu7609wFOtE",
+   "title": "Build AI Agents with Google ADK",
+   "slug": "build-ai-agents-with-google-adk-56245",
+   "status": "published",
+   "views": 33,
+   "clicks": 4,
+   "ctr": 12.1,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "5n-fyqDbhDLZZETfkIStn7e1",
+   "title": "AB-250 Practice Test Dynamics 365 Contact Center AI Engineer",
+   "slug": "ab-250-practice-test-dynamics-365-contact-center-ai-engineer-56152",
+   "status": "published",
+   "views": 29,
+   "clicks": 4,
+   "ctr": 13.8,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "li5koi0lc9jiae0a05cvii",
+   "title": "[TR] Ollama ile Yapay Zeka: Llama, Deepseek, Mistral, QwQ",
+   "slug": "-tr-ollama-ile-yapay-zeka-llama-deepseek-mistral-qwq-29661",
+   "status": "published",
+   "views": 28,
+   "clicks": 4,
+   "ctr": 14.3,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "tGWoxMEmk1Ux3k1o4TkUeBkR",
+   "title": "LLMs and AI Chatbots: How and Why They Work the Way They Do",
+   "slug": "llms-and-ai-chatbots-how-and-why-they-work-the-way-they-do-71151",
+   "status": "published",
+   "views": 26,
+   "clicks": 4,
+   "ctr": 15.4,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "mmB0VuUblnNHZ8XJS_3tUeR3",
+   "title": "Complete Salesforce Administrator Masterclass Training 2026",
+   "slug": "complete-salesforce-administrator-masterclass-training-2026-18699",
+   "status": "published",
+   "views": 25,
+   "clicks": 4,
+   "ctr": 16,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "cnVjlvIKNN5mlqnfOtAAv0gK",
+   "title": "AZ-802 Practice Tests Set 2: 298 Questions Explained",
+   "slug": "az-802-practice-tests-set-2-298-questions-explained-86100",
+   "status": "published",
+   "views": 25,
+   "clicks": 4,
+   "ctr": 16,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "Z_Vg2pvfpOgHd_jP811HTC5H",
+   "title": "Complete Node.js Developer 2026: APIs, Projects & Deployment",
+   "slug": "complete-node-js-developer-2026-apis-projects-deployment-85791",
+   "status": "published",
+   "views": 22,
+   "clicks": 4,
+   "ctr": 18.2,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "mDcmM4pqL7PFooRuUoQR2urS",
+   "title": "AI-103 Practice Tests 2026: Azure AI Apps & Agents Developer",
+   "slug": "ai-103-practice-tests-2026-azure-ai-apps-agents-developer-36541",
+   "status": "published",
+   "views": 20,
+   "clicks": 4,
+   "ctr": 20,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "rtjOX0B75wfubPOsF14S18Oh",
+   "title": "Defense Cybersecurity & IT Architecture",
+   "slug": "defense-cybersecurity-it-architecture-32257",
+   "status": "published",
+   "views": 19,
+   "clicks": 4,
+   "ctr": 21.1,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "52_foBLHSnVH5Ar5sD6MHap5",
+   "title": "Python 103: Data Visualization with Python 2027",
+   "slug": "python-103-data-visualization-with-python-2027-23618",
+   "status": "published",
+   "views": 19,
+   "clicks": 4,
+   "ctr": 21.1,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "1PVfud-X_0lULRTtKVGHygFa",
+   "title": "Python 104: Applied Data Science with Python 2027",
+   "slug": "python-104-applied-data-science-with-python-2027-50568",
+   "status": "published",
+   "views": 18,
+   "clicks": 4,
+   "ctr": 22.2,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "LIAY6-fF183B_y2MWQAO6JDu",
+   "title": "Mastering MySQL: From Beginner to Advanced",
+   "slug": "mastering-mysql-from-beginner-to-advanced-29568",
+   "status": "published",
+   "views": 17,
+   "clicks": 4,
+   "ctr": 23.5,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "ILJ9YRHJomp1Vk1qhoNT-ztD",
+   "title": "Master Apache Web Server: Setup, Secure & Optimize",
+   "slug": "master-apache-web-server-setup-secure-optimize-80131",
+   "status": "published",
+   "views": 17,
+   "clicks": 4,
+   "ctr": 23.5,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "cEWViL5AtO3TwjzdCf2G23BD",
+   "title": "NCP-AAI NVIDIA Agentic AI Professional Practice Tests",
+   "slug": "ncp-aai-nvidia-agentic-ai-professional-practice-tests-93700",
+   "status": "published",
+   "views": 16,
+   "clicks": 4,
+   "ctr": 25,
+   "member_clicks": 4
+  },
+  {
+   "course_id": "-i6RyA__QSE_xl6gzdpg5rQK",
+   "title": "Microsoft Excel Masterclass: From Beginner to Advanced",
+   "slug": "microsoft-excel-masterclass-from-beginner-to-advanced-21895",
+   "status": "published",
+   "views": 16,
+   "clicks": 4,
+   "ctr": 25,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "21_YFTTgs7NHFR-X4gJ36zY-",
+   "title": "Cybersecurity & Ethical Hacking: Master Mock Exams",
+   "slug": "cybersecurity-ethical-hacking-master-mock-exams-94890",
+   "status": "published",
+   "views": 13,
+   "clicks": 4,
+   "ctr": 30.8,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "fOjb97NJUogR43FbnLurAaHB",
+   "title": "AI Supply Chain Security: Models, Data, Tools and Vendors",
+   "slug": "ai-supply-chain-security-models-data-tools-and-vendors-57689",
+   "status": "published",
+   "views": 13,
+   "clicks": 4,
+   "ctr": 30.8,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "DO0M92Jx1Ns9M8h1u8NAAVP0",
+   "title": "Mastering Azure DevOps: From Beginner to Advanced",
+   "slug": "mastering-azure-devops-from-beginner-to-advanced-75001",
+   "status": "published",
+   "views": 12,
+   "clicks": 4,
+   "ctr": 33.3,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "zQTlSXbf_l814B_MKXcuKxgc",
+   "title": "AI PROMPT ENGINEERING: Generative AI + ChatGPT",
+   "slug": "ai-prompt-engineering-generative-ai-chatgpt-53147",
+   "status": "published",
+   "views": 12,
+   "clicks": 4,
+   "ctr": 33.3,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "xoHUgvx9O-c7zp6JvlWM4Ab_",
+   "title": "Machine Learning, AI & Neural Networks: A Complete Course",
+   "slug": "machine-learning-ai-neural-networks-a-complete-course-21923",
+   "status": "published",
+   "views": 12,
+   "clicks": 4,
+   "ctr": 33.3,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "LMaNGqBrljQp85VHZ7ahWXqU",
+   "title": "The Complete React JS Developer: From Zero to Deployment",
+   "slug": "the-complete-react-js-developer-from-zero-to-deployment-33600",
+   "status": "published",
+   "views": 11,
+   "clicks": 4,
+   "ctr": 36.4,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "ESSJLoPcfv8oWX-ayZK_P2kg",
+   "title": "WiFi Hacking & Wireless Penetration Testing with Kali Linux",
+   "slug": "wifi-hacking-wireless-penetration-testing-with-kali-linux-46380",
+   "status": "published",
+   "views": 10,
+   "clicks": 4,
+   "ctr": 40,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "NZ1mMwlyevxifYXq7N5b9ouq",
+   "title": "Complete COBOL Bootcamp 2026: From Basics to Enterprise",
+   "slug": "complete-cobol-bootcamp-2026-from-basics-to-enterprise-35007",
+   "status": "published",
+   "views": 9,
+   "clicks": 4,
+   "ctr": 44.4,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "2POoOlVoL-MmT33T0kFN9zdD",
+   "title": "DP-900 Practice Tests 2026 Microsoft Azure Data Fundamentals",
+   "slug": "dp-900-practice-tests-2026-microsoft-azure-data-fundamentals-69103",
+   "status": "published",
+   "views": 9,
+   "clicks": 4,
+   "ctr": 44.4,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "1z381esqd2jjs5clu6diwe",
+   "title": "AI Product Manager Explorer Certificate",
+   "slug": "ai-product-manager-explorer-certificate-68653",
+   "status": "published",
+   "views": 9,
+   "clicks": 4,
+   "ctr": 44.4,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "BxMLVGHY7dbA9WzAcgeBR4v7",
+   "title": "Python Business Reporting and Dashboard Automation",
+   "slug": "python-business-reporting-and-dashboard-automation-83293",
+   "status": "published",
+   "views": 8,
+   "clicks": 4,
+   "ctr": 50,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "riUWYbsEFEt92L1r80TT9_vQ",
+   "title": "Learn German: 800 Real-Life Conversations - Deutsch Lernen",
+   "slug": "learn-german-800-real-life-conversations-deutsch-lernen-73016",
+   "status": "published",
+   "views": 8,
+   "clicks": 4,
+   "ctr": 50,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "mwb3cLDVrTq-Z-79Bh9EMM5E",
+   "title": "Prompt Engineering Frameworks for Automated Workflows",
+   "slug": "prompt-engineering-frameworks-for-automated-workflows-41171",
+   "status": "published",
+   "views": 8,
+   "clicks": 4,
+   "ctr": 50,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "sTl_3sk9pygYb9Uyia3xvOAg",
+   "title": "CompTIA SecAI+ Certification Practice Tests | 500+ Questions",
+   "slug": "comptia-secai-certification-practice-tests-500-questions-46738",
+   "status": "published",
+   "views": 7,
+   "clicks": 4,
+   "ctr": 57.1,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "CuYjSktIBuXPtyAJWdVFCINU",
+   "title": "AI Agent Engineer",
+   "slug": "ai-agent-engineer-36027",
+   "status": "published",
+   "views": 7,
+   "clicks": 4,
+   "ctr": 57.1,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "NtQamSxcD4Kl1_i-9EwUI4-S",
+   "title": "NCP-AIN NVIDIA AI Networking Professional Practice Tests",
+   "slug": "ncp-ain-nvidia-ai-networking-professional-practice-tests-95538",
+   "status": "published",
+   "views": 6,
+   "clicks": 4,
+   "ctr": 66.7,
+   "member_clicks": 4
+  },
+  {
+   "course_id": "GdMF1UqrU_HDcKuL0OiL30LO",
+   "title": "Python Web Scraping: Build a Complete Web Scraping Toolkit",
+   "slug": "python-web-scraping-build-a-complete-web-scraping-toolkit-16153",
+   "status": "published",
+   "views": 6,
+   "clicks": 4,
+   "ctr": 66.7,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "emjrp5o4qvjycrr6fvv1x8",
+   "title": "Complete JavaScript Programming: From Novice to Expert",
+   "slug": "complete-javascript-programming-from-novice-to-expert-53323",
+   "status": "published",
+   "views": 6,
+   "clicks": 4,
+   "ctr": 66.7,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "mBZxbmD_WJNWdxQ09Jd8tixf",
+   "title": "AI Agents with Python: Beginner to Production",
+   "slug": "ai-agents-with-python-beginner-to-production-69855",
+   "status": "published",
+   "views": 2,
+   "clicks": 4,
+   "ctr": 200,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "K_uJN2SkBNFTTWEPDYWIzYcO",
+   "title": "How to Speak with Impact: Listen, Clarify and Connect",
+   "slug": "how-to-speak-with-impact-listen-clarify-and-connect-68530",
+   "status": "published",
+   "views": 193,
+   "clicks": 3,
+   "ctr": 1.6,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "JDw8qO2kdMD4AbBD8kW-QO8w",
+   "title": "SC-401 Practice Tests: 294 Questions Explained",
+   "slug": "sc-401-practice-tests-294-questions-explained-73504",
+   "status": "published",
+   "views": 121,
+   "clicks": 3,
+   "ctr": 2.5,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "xpuMKvBO2XskBWLDmHm7TiD7",
+   "title": "[AR] دورة ماجستير في هندسة الذكاء الاصطناعي (AI)",
+   "slug": "-ar-ai--11808",
+   "status": "published",
+   "views": 73,
+   "clicks": 3,
+   "ctr": 4.1,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "cMiiN9FZZFyQQkGWPc42UkV0",
+   "title": "Build a Computer From Scratch: Binary to CPU to Assembly",
+   "slug": "build-a-computer-from-scratch-binary-to-cpu-to-assembly-92679",
+   "status": "published",
+   "views": 70,
+   "clicks": 3,
+   "ctr": 4.3,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "fdzJ6v9ByPbpJuOZMOtj3ScI",
+   "title": "Linux Bash Shell Scripting Incl. AWK, SED and 10+ Projects",
+   "slug": "linux-bash-shell-scripting-incl-awk-sed-and-10-projects-30291",
+   "status": "published",
+   "views": 57,
+   "clicks": 3,
+   "ctr": 5.3,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "r1pgw3ja0KKGb-vnCps5QoWL",
+   "title": "Post-Quantum Cryptography (PQC) Migration for Engineers",
+   "slug": "post-quantum-cryptography-pqc-migration-for-engineers-17181",
+   "status": "published",
+   "views": 56,
+   "clicks": 3,
+   "ctr": 5.4,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "NPFjpOvOKEy0Ke_OIFr6Qg1u",
+   "title": "Machine Learning (ML) Practice Tests [2026]",
+   "slug": "machine-learning-ml-practice-tests-2026-41757",
+   "status": "published",
+   "views": 48,
+   "clicks": 3,
+   "ctr": 6.3,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "eRcWau0YJfDUtafBxKWM3g9d",
+   "title": "Marketing Psychology Mastery: Digital Persuasion & Behavior",
+   "slug": "marketing-psychology-mastery-digital-persuasion-behavior-63581",
+   "status": "published",
+   "views": 45,
+   "clicks": 3,
+   "ctr": 6.7,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "6GO7gnhQX_pY4ObXk7bt4bjP",
+   "title": "CompTIA Security+ SY0-801 (V8) Practice Tests",
+   "slug": "comptia-security-sy0-801-v8-practice-tests-82554",
+   "status": "published",
+   "views": 43,
+   "clicks": 3,
+   "ctr": 7,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "LRypC8R49-b9b7kHWAKS7skp",
+   "title": "Databricks Generative AI Engineer Associate Practice Tests",
+   "slug": "databricks-generative-ai-engineer-associate-practice-tests-89129",
+   "status": "published",
+   "views": 42,
+   "clicks": 3,
+   "ctr": 7.1,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "vtxgC_tlPkQuTPH5ATTDiPoc",
+   "title": "Advanced Excel: Business Analytics & Financial Modeling",
+   "slug": "advanced-excel-business-analytics-financial-modeling-64205",
+   "status": "published",
+   "views": 42,
+   "clicks": 3,
+   "ctr": 7.1,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "-5dU1rUhLiMcJv6t2zKRn3xb",
+   "title": "German Grammar A1-A2: Animated Lessons and Practice",
+   "slug": "german-grammar-a1-a2-animated-lessons-and-practice-28580",
+   "status": "published",
+   "views": 34,
+   "clicks": 3,
+   "ctr": 8.8,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "VtloQJJa1Z2tbFMZbU2pVlCq",
+   "title": "Mastering SEO: From Beginner to Pro in Digital Marketing",
+   "slug": "mastering-seo-from-beginner-to-pro-in-digital-marketing-50442",
+   "status": "published",
+   "views": 32,
+   "clicks": 3,
+   "ctr": 9.4,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "fhufXFLWxevtm9d7cVahI-BK",
+   "title": "Digital Marketing Mastery: SEO, Social Media & Ads Quizzes",
+   "slug": "digital-marketing-mastery-seo-social-media-ads-quizzes-25695",
+   "status": "published",
+   "views": 32,
+   "clicks": 3,
+   "ctr": 9.4,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "7H0BHOHPBEUqVuSlQu5UuaJf",
+   "title": "Microsoft Power BI (PL-300): Certification Practice Tests",
+   "slug": "microsoft-power-bi-pl-300-certification-practice-tests-78861",
+   "status": "published",
+   "views": 31,
+   "clicks": 3,
+   "ctr": 9.7,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "c_80JasJLsI-UAricanvwkPN",
+   "title": "Claude Certified Developer – Foundations (CCDV-F)",
+   "slug": "claude-certified-developer-foundations-ccdv-f-37717",
+   "status": "published",
+   "views": 31,
+   "clicks": 3,
+   "ctr": 9.7,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "jkKgCLZ9JLFmSI0Qyfte72yQ",
+   "title": "AI Security, Safety, and Guardrails Practice Tests [2026]",
+   "slug": "ai-security-safety-and-guardrails-practice-tests-2026-40846",
+   "status": "published",
+   "views": 31,
+   "clicks": 3,
+   "ctr": 9.7,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "QCz1qAXrcJ4pihiE2UOyPjHL",
+   "title": "Coding the Brain: AI & Machine Learning for BCIs",
+   "slug": "coding-the-brain-ai-machine-learning-for-bcis-16062",
+   "status": "published",
+   "views": 30,
+   "clicks": 3,
+   "ctr": 10,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "qJhUeD8clppG6DYylKjX9biC",
+   "title": "Cloud Security Essentials: Securing Cloud Environments",
+   "slug": "cloud-security-essentials-securing-cloud-environments-21090",
+   "status": "published",
+   "views": 28,
+   "clicks": 3,
+   "ctr": 10.7,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "Aua1s5z_rRSlEMpi72mZ0jq-",
+   "title": "Bug Bounty Hunting: Ethical Hacking & Web Pentesting Guide",
+   "slug": "bug-bounty-hunting-ethical-hacking-web-pentesting-guide-19611",
+   "status": "published",
+   "views": 23,
+   "clicks": 3,
+   "ctr": 13,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "Cn0u508DZlIxJiaUhnbTuENs",
+   "title": "VLSI Architecture Full Course",
+   "slug": "vlsi-architecture-full-course-65524",
+   "status": "published",
+   "views": 21,
+   "clicks": 3,
+   "ctr": 14.3,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "84t_5UO_TeW5v_rCa0VkeqQ1",
+   "title": "Hybrid Windows Server with Azure Arc: Hands-On Labs",
+   "slug": "hybrid-windows-server-with-azure-arc-hands-on-labs-34757",
+   "status": "published",
+   "views": 21,
+   "clicks": 3,
+   "ctr": 14.3,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "P09jq1bJoPTA5xtFFVceMp5c",
+   "title": "AI SaaS App Development: Build Business Application No Code",
+   "slug": "ai-saas-app-development-build-business-application-no-code-31299",
+   "status": "published",
+   "views": 21,
+   "clicks": 3,
+   "ctr": 14.3,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "MXg0TS2YgDbz6hJ_--8g5ph6",
+   "title": "LLM Evaluation, Testing & Monitoring",
+   "slug": "llm-evaluation-testing-monitoring-56273",
+   "status": "published",
+   "views": 20,
+   "clicks": 3,
+   "ctr": 15,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "2PhgLsuifxUvzcMthGfsFN0i",
+   "title": "دبلومة التسويق الشامل",
+   "slug": "-93095",
+   "status": "published",
+   "views": 19,
+   "clicks": 3,
+   "ctr": 15.8,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "Qa0mhbTsbjj_rjwpAjbnojBX",
+   "title": "CCDV-F Practice Tests 2026: Claude Developer Foundations",
+   "slug": "ccdv-f-practice-tests-2026-claude-developer-foundations-72673",
+   "status": "published",
+   "views": 19,
+   "clicks": 3,
+   "ctr": 15.8,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "fhcdwighg0qw8y9lr7i4z",
+   "title": "Certified NVIDIA AI Expert: End-to-End GPU-Accelerated AI",
+   "slug": "certified-nvidia-ai-expert-end-to-end-gpu-accelerated-ai-82506",
+   "status": "published",
+   "views": 18,
+   "clicks": 3,
+   "ctr": 16.7,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "i2k0f77-1jcF0J5dZqKZDAk_",
+   "title": "Python for Automation: Automate Tasks, Excel, Web and Files",
+   "slug": "python-for-automation-automate-tasks-excel-web-and-files-78402",
+   "status": "published",
+   "views": 18,
+   "clicks": 3,
+   "ctr": 16.7,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "sIWkwLeylzMJ7SOp3MomUAmT",
+   "title": "School of AI Certified Solutions Architect (Associate)",
+   "slug": "school-of-ai-certified-solutions-architect-associate--27786",
+   "status": "published",
+   "views": 18,
+   "clicks": 3,
+   "ctr": 16.7,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "jI5wTOjQJroU4QqBfDATg17j",
+   "title": "Microsoft Excel: Data Analysis, Management and Visualization",
+   "slug": "microsoft-excel-data-analysis-management-and-visualization-27558",
+   "status": "published",
+   "views": 16,
+   "clicks": 3,
+   "ctr": 18.8,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "p0ktxychbwdkb37x1r8u8",
+   "title": "Java Fundamentals Course For Beginners",
+   "slug": "java-fundamentals-course-for-beginners-91692",
+   "status": "published",
+   "views": 16,
+   "clicks": 3,
+   "ctr": 18.8,
+   "member_clicks": 2
+  },
+  {
+   "course_id": "xPDDIHoC-9pe6nIBCCYh9Dxc",
+   "title": "AI-901 Practice Tests 2026: Microsoft Azure AI Fundamentals",
+   "slug": "ai-901-practice-tests-2026-microsoft-azure-ai-fundamentals-86137",
+   "status": "published",
+   "views": 16,
+   "clicks": 3,
+   "ctr": 18.8,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "2hiRnOhrscb-B2KAhDMRtr2r",
+   "title": "Odoo 18 Certification: Purchase, Sale, Inventory Mastery",
+   "slug": "odoo-18-certification-purchase-sale-inventory-mastery-13522",
+   "status": "published",
+   "views": 16,
+   "clicks": 3,
+   "ctr": 18.8,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "iis792GPPXowZ3fX5gABzypm",
+   "title": "Complete Database Course: SQL, MySQL, PostgreSQL & MongoDB",
+   "slug": "complete-database-course-sql-mysql-postgresql-mongodb-75496",
+   "status": "published",
+   "views": 15,
+   "clicks": 3,
+   "ctr": 20,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "mY-mtadS5rWhAIWbpreSyRIq",
+   "title": "No-Code AI Agents 2027: n8n, Python, MCP & RAG Bootcamp",
+   "slug": "no-code-ai-agents-2027-n8n-python-mcp-rag-bootcamp-71173",
+   "status": "published",
+   "views": 15,
+   "clicks": 3,
+   "ctr": 20,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "IhYySIzqj7O5l78OWbd80mcd",
+   "title": "Learn Linux Shell Scripting for Admins & DevOps in 2 Hours",
+   "slug": "learn-linux-shell-scripting-for-admins-devops-in-2-hours-81219",
+   "status": "published",
+   "views": 14,
+   "clicks": 3,
+   "ctr": 21.4,
+   "member_clicks": 0
+  },
+  {
+   "course_id": "8Vjn3kRNzxMtQg2WV69rzSPb",
+   "title": "Certified Master in Artificial General Intelligence Systems",
+   "slug": "certified-master-in-artificial-general-intelligence-systems-65083",
+   "status": "published",
+   "views": 13,
+   "clicks": 3,
+   "ctr": 23.1,
+   "member_clicks": 1
+  },
+  {
+   "course_id": "rPO4rRk7NXk_BwYmGzeoVe5b",
+   "title": "Microsoft Azure Fundamentals (AZ-900): Practice Exams",
+   "slug": "microsoft-azure-fundamentals-az-900-practice-exams-98605",
+   "status": "published",
+   "views": 13,
+   "clicks": 3,
+   "ctr": 23.1,
+   "member_clicks": 1
+  }
+ ]
 }

@@ -1,5 +1,16 @@
 [
  {
+  "id": 320,
+  "key": "promo-offer-badge-4x5",
+  "scheduler_key": "scene:promo-offer-badge-4x5",
+  "name": "Promo: offer badge",
+  "required_courses": 1,
+  "weight": 1,
+  "active": true,
+  "category": null,
+  "version": 2
+ },
+ {
   "id": 290,
   "key": "promo-gemini-surf-4x5",
   "scheduler_key": "scene:promo-gemini-surf-4x5",
@@ -158,17 +169,6 @@
   "key": "promo-flash-24-hours-4x5",
   "scheduler_key": "scene:promo-flash-24-hours-4x5",
   "name": "Promo: 24 hours flash deals",
-  "required_courses": 0,
-  "weight": 1,
-  "active": true,
-  "category": null,
-  "version": 1
- },
- {
-  "id": 320,
-  "key": "promo-offer-badge-4x5",
-  "scheduler_key": "scene:promo-offer-badge-4x5",
-  "name": "Promo: offer badge",
   "required_courses": 0,
   "weight": 1,
   "active": true,

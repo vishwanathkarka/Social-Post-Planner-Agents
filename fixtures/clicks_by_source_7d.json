@@ -1,1 +1,149 @@
-{"available": true, "days": 7, "sources": [{"kind": "post", "label": "Telegram", "visits": 440, "clicks": 237}, {"kind": "post", "label": "WhatsApp", "visits": 313, "clicks": 10}, {"kind": "post", "label": "LinkedIn", "visits": 219, "clicks": 2}, {"kind": "post", "label": "Facebook", "visits": 64, "clicks": 0}]}
+{
+ "days": 7,
+ "sources": [
+  {
+   "visits": 5541,
+   "pages": 6654,
+   "views": 5913,
+   "clicks": 357,
+   "kind": "direct",
+   "label": "Direct",
+   "ctr": 6
+  },
+  {
+   "visits": 440,
+   "pages": 891,
+   "views": 686,
+   "clicks": 237,
+   "kind": "post",
+   "label": "Telegram",
+   "ctr": 34.5
+  },
+  {
+   "visits": 313,
+   "pages": 348,
+   "views": 331,
+   "clicks": 10,
+   "kind": "post",
+   "label": "WhatsApp",
+   "ctr": 3
+  },
+  {
+   "visits": 219,
+   "pages": 228,
+   "views": 200,
+   "clicks": 2,
+   "kind": "post",
+   "label": "LinkedIn",
+   "ctr": 1
+  },
+  {
+   "visits": 64,
+   "pages": 68,
+   "views": 58,
+   "clicks": 0,
+   "kind": "post",
+   "label": "Facebook",
+   "ctr": 0
+  },
+  {
+   "visits": 25,
+   "pages": 37,
+   "views": 24,
+   "clicks": 2,
+   "kind": "social",
+   "label": "Facebook",
+   "ctr": 8.3
+  },
+  {
+   "visits": 9,
+   "pages": 176,
+   "views": 46,
+   "clicks": 40,
+   "kind": "search",
+   "label": "Bing",
+   "ctr": 87
+  },
+  {
+   "visits": 4,
+   "pages": 31,
+   "views": 11,
+   "clicks": 8,
+   "kind": "post",
+   "label": "Chatgpt.com",
+   "ctr": 72.7
+  },
+  {
+   "visits": 4,
+   "pages": 14,
+   "views": 7,
+   "clicks": 2,
+   "kind": "search",
+   "label": "Google",
+   "ctr": 28.6
+  },
+  {
+   "visits": 3,
+   "pages": 47,
+   "views": 12,
+   "clicks": 8,
+   "kind": "search",
+   "label": "Brave Search",
+   "ctr": 66.7
+  },
+  {
+   "visits": 1,
+   "pages": 2,
+   "views": 2,
+   "clicks": 1,
+   "kind": "social",
+   "label": "Telegram",
+   "ctr": 50
+  },
+  {
+   "visits": 1,
+   "pages": 3,
+   "views": 1,
+   "clicks": 1,
+   "kind": "search",
+   "label": "DuckDuckGo",
+   "ctr": 100
+  },
+  {
+   "visits": 1,
+   "pages": 5,
+   "views": 1,
+   "clicks": 1,
+   "kind": "social",
+   "label": "LinkedIn",
+   "ctr": 100
+  },
+  {
+   "visits": 1,
+   "pages": 3,
+   "views": 3,
+   "clicks": 0,
+   "kind": "site",
+   "label": "github.com",
+   "ctr": 0
+  },
+  {
+   "visits": 1,
+   "pages": 1,
+   "views": 1,
+   "clicks": 0,
+   "kind": "site",
+   "label": "com.linkedin.android",
+   "ctr": 0
+  },
+  {
+   "visits": 1,
+   "pages": 1,
+   "views": 0,
+   "clicks": 0,
+   "kind": "site",
+   "label": "l.meta.ai",
+   "ctr": 0
+  }
+ ]
+}

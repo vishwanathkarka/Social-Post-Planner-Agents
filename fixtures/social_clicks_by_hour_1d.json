@@ -1,1 +1,169 @@
-{"available": true, "hours": [{"hour": 0, "bySource": {"facebook": 14, "telegram": 1}}, {"hour": 1, "bySource": {"telegram": 20, "whatsapp": 26}}, {"hour": 2, "bySource": {}}, {"hour": 3, "bySource": {"facebook": 1}}, {"hour": 4, "bySource": {}}, {"hour": 5, "bySource": {}}, {"hour": 6, "bySource": {"whatsapp": 2, "telegram": 5}}, {"hour": 7, "bySource": {}}, {"hour": 8, "bySource": {"telegram": 2}}, {"hour": 9, "bySource": {}}, {"hour": 10, "bySource": {"linkedin": 2}}, {"hour": 11, "bySource": {}}, {"hour": 12, "bySource": {"telegram": 2}}, {"hour": 13, "bySource": {"telegram": 2}}, {"hour": 14, "bySource": {"whatsapp": 20, "telegram": 31, "linkedin": 9, "facebook": 33}}, {"hour": 15, "bySource": {"telegram": 1}}, {"hour": 16, "bySource": {"telegram": 1}}, {"hour": 17, "bySource": {"linkedin": 5}}, {"hour": 18, "bySource": {"facebook": 14, "telegram": 6, "whatsapp": 1}}, {"hour": 19, "bySource": {"telegram": 1}}, {"hour": 20, "bySource": {"linkedin": 9}}, {"hour": 21, "bySource": {"linkedin": 1}}, {"hour": 22, "bySource": {"telegram": 2}}, {"hour": 23, "bySource": {"linkedin": 8}}]}
+{
+ "available": true,
+ "days": 1,
+ "hours": [
+  {
+   "hour": 0,
+   "total": 15,
+   "bySource": {
+    "facebook": 14,
+    "telegram": 1
+   }
+  },
+  {
+   "hour": 1,
+   "total": 46,
+   "bySource": {
+    "telegram": 20,
+    "whatsapp": 26
+   }
+  },
+  {
+   "hour": 2,
+   "total": 0,
+   "bySource": {}
+  },
+  {
+   "hour": 3,
+   "total": 1,
+   "bySource": {
+    "facebook": 1
+   }
+  },
+  {
+   "hour": 4,
+   "total": 0,
+   "bySource": {}
+  },
+  {
+   "hour": 5,
+   "total": 0,
+   "bySource": {}
+  },
+  {
+   "hour": 6,
+   "total": 7,
+   "bySource": {
+    "whatsapp": 2,
+    "telegram": 5
+   }
+  },
+  {
+   "hour": 7,
+   "total": 0,
+   "bySource": {}
+  },
+  {
+   "hour": 8,
+   "total": 2,
+   "bySource": {
+    "telegram": 2
+   }
+  },
+  {
+   "hour": 9,
+   "total": 0,
+   "bySource": {}
+  },
+  {
+   "hour": 10,
+   "total": 0,
+   "bySource": {}
+  },
+  {
+   "hour": 11,
+   "total": 0,
+   "bySource": {}
+  },
+  {
+   "hour": 12,
+   "total": 2,
+   "bySource": {
+    "telegram": 2
+   }
+  },
+  {
+   "hour": 13,
+   "total": 2,
+   "bySource": {
+    "telegram": 2
+   }
+  },
+  {
+   "hour": 14,
+   "total": 94,
+   "bySource": {
+    "whatsapp": 20,
+    "telegram": 31,
+    "chatgpt.com": 1,
+    "linkedin": 9,
+    "facebook": 33
+   }
+  },
+  {
+   "hour": 15,
+   "total": 1,
+   "bySource": {
+    "telegram": 1
+   }
+  },
+  {
+   "hour": 16,
+   "total": 1,
+   "bySource": {
+    "telegram": 1
+   }
+  },
+  {
+   "hour": 17,
+   "total": 5,
+   "bySource": {
+    "linkedin": 5
+   }
+  },
+  {
+   "hour": 18,
+   "total": 21,
+   "bySource": {
+    "facebook": 14,
+    "telegram": 6,
+    "whatsapp": 1
+   }
+  },
+  {
+   "hour": 19,
+   "total": 1,
+   "bySource": {
+    "telegram": 1
+   }
+  },
+  {
+   "hour": 20,
+   "total": 9,
+   "bySource": {
+    "linkedin": 9
+   }
+  },
+  {
+   "hour": 21,
+   "total": 1,
+   "bySource": {
+    "linkedin": 1
+   }
+  },
+  {
+   "hour": 22,
+   "total": 2,
+   "bySource": {
+    "telegram": 2
+   }
+  },
+  {
+   "hour": 23,
+   "total": 8,
+   "bySource": {
+    "linkedin": 8
+   }
+  }
+ ]
+}

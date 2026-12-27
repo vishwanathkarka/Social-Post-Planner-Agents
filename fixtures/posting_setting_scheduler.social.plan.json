@@ -1,1 +1,77 @@
-{"key": "scheduler.social.plan", "value": {"timezone": "Asia/Kolkata", "rules": [{"name": "Morning: urgency look (expires soon)", "when": {"windows": [{"start": "05:00", "end": "11:00"}]}, "then": {"mode": "templates", "keys": ["bigNumber", "countdownBanner"]}}, {"name": "Evening: top rated look", "when": {"windows": [{"start": "18:00", "end": "21:00"}]}, "then": {"mode": "templates", "keys": ["heroPicks", "topRated"]}}], "otherwise": {"mode": "templates", "keys": ["bigNumber", "blackGoldSpotlight", "carouselCover", "categorySpotlight", "compactList", "countdownBanner", "denseGrid", "editorialIndex", "filmstrip", "grid2x2", "groupedCatalog", "heroPicks", "heroTrio", "holoConsole", "magazine", "mintZigzag", "neonStatCover", "scrapbookGrid", "skillsChecklist", "tiltedFrames", "toolkitGrid", "topRated", "typoList", "whyPay", "zigzagFeed"]}}}
+{
+ "key": "scheduler.social.plan",
+ "title": "Posting plan",
+ "description": "Course posters: if it is this time, day or date then use only these templates, or do not post.",
+ "value": {
+  "timezone": "Asia/Kolkata",
+  "rules": [
+   {
+    "name": "Morning: urgency look (expires soon)",
+    "when": {
+     "windows": [
+      {
+       "start": "05:00",
+       "end": "11:00"
+      }
+     ]
+    },
+    "then": {
+     "mode": "templates",
+     "keys": [
+      "bigNumber",
+      "countdownBanner"
+     ]
+    }
+   },
+   {
+    "name": "Evening: top rated look",
+    "when": {
+     "windows": [
+      {
+       "start": "18:00",
+       "end": "21:00"
+      }
+     ]
+    },
+    "then": {
+     "mode": "templates",
+     "keys": [
+      "heroPicks",
+      "topRated"
+     ]
+    }
+   }
+  ],
+  "otherwise": {
+   "mode": "templates",
+   "keys": [
+    "bigNumber",
+    "blackGoldSpotlight",
+    "carouselCover",
+    "categorySpotlight",
+    "compactList",
+    "countdownBanner",
+    "denseGrid",
+    "editorialIndex",
+    "filmstrip",
+    "grid2x2",
+    "groupedCatalog",
+    "heroPicks",
+    "heroTrio",
+    "holoConsole",
+    "magazine",
+    "mintZigzag",
+    "neonStatCover",
+    "scrapbookGrid",
+    "skillsChecklist",
+    "tiltedFrames",
+    "toolkitGrid",
+    "topRated",
+    "typoList",
+    "whyPay",
+    "zigzagFeed"
+   ]
+  }
+ },
+ "updated_at": "2026-12-23T05:03:14.000Z"
+}
