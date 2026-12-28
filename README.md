@@ -86,3 +86,19 @@ Each run first learns from yesterday's saved plan, then plans today and saves `s
 Add one posting agent after plan_writer that needs a human approval per plan
 (e.g. a Telegram message with Approve), and give only that agent a write key.
 Then mark plans `posted: true` so the learner can credit templates and topics.
+
+## Scheduler settings (shadow mode first)
+
+```
+python run.py settings --source mcp          # SHADOW (default): saves old/new/reason to state/shadow/<date>.json, sends nothing
+python run.py settings --source mcp --live   # sends the changes with posting_setting_set and logs each change_id to state/live/<date>.json
+```
+
+- Only two settings can change: `scheduler.posters.times` (times only; the time zone stays America/New_York) and
+  `scheduler.social.plan` (the template list of each time window, using only active templates or the built-in
+  layouts the plan already uses). `scheduler.social.posting`, `scheduler.social.rules`, poster on/off and every
+  other tool are blocked in `sd_agents/settings.py`. There are no deletes.
+- `--live` needs `SD_MCP_WRITE_AUTH_HEADER` in `.env` (a key with Edit on posting-plan only). Shadow runs use the
+  read key and never load the write key.
+- Server cron (12:00 UTC, shadow only):
+  `0 12 * * * cd /root/sd-posting-agents && set -a && . ./.env && set +a && .venv/bin/python run.py settings --source mcp >> state/settings-shadow.log 2>&1`

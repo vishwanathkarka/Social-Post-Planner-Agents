@@ -1,7 +1,8 @@
 # Where the agents get their data from:
 #   McpSource     - the live StillDiscount admin MCP (read-only key)
 #   FixtureSource - saved JSON files in ./fixtures, for offline runs and tests
-# Both only allow the read tools listed below, so the agents can't change anything.
+# Both only allow the read tools listed below. The one write tool is reachable only through
+# sd_agents/settings.py (McpWriter), which checks every write first.
 
 import json
 import os
@@ -18,9 +19,13 @@ READ_ONLY_TOOLS = {
 }
 
 
-def check_tool(tool):
-    if tool not in READ_ONLY_TOOLS:
-        raise PermissionError(f"tool '{tool}' is not on the read-only allow list")
+WRITE_TOOLS = {"posting_setting_set"}
+
+
+def check_tool(tool, allow_write=False):
+    if tool in READ_ONLY_TOOLS or (allow_write and tool in WRITE_TOOLS):
+        return
+    raise PermissionError(f"tool '{tool}' is not on the read-only allow list")
 
 
 class FixtureSource:
@@ -57,17 +62,18 @@ class McpSource:
     # Needs SD_MCP_URL and SD_MCP_AUTH_HEADER, e.g. "Authorization: Bearer <key>"
     name = "mcp"
 
-    def __init__(self):
+    def __init__(self, auth_header=None, allow_write=False):
         self.url = os.environ["SD_MCP_URL"]
         self.headers = {}
-        header = os.environ.get("SD_MCP_AUTH_HEADER", "")
+        self.allow_write = allow_write
+        header = auth_header if auth_header is not None else os.environ.get("SD_MCP_AUTH_HEADER", "")
         if ":" in header:
             key, value = header.split(":", 1)
             self.headers[key.strip()] = value.strip()
         self.manager = None
 
     async def call(self, tool, **args):
-        check_tool(tool)
+        check_tool(tool, self.allow_write)
         if self.manager is None:
             # ADK's own MCP client, so we don't depend on a separate MCP version
             from google.adk.tools.mcp_tool import StreamableHTTPConnectionParams

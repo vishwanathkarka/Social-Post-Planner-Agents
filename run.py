@@ -6,8 +6,12 @@
 #   python run.py dry-run --date 2026-12-28  plan another New York date
 #   python run.py dry-run --json             full plan as JSON
 #   python run.py snapshot                   save live MCP data into ./fixtures
+#   python run.py settings --source mcp      SHADOW: work out the poster-time and template-window changes and save
+#                                            them to state/shadow/<date>.json; nothing is sent
+#   python run.py settings --source mcp --live   send those changes (posting_setting_set; logs each change_id)
 #
-# Nothing here posts, changes settings or edits templates.
+# Nothing here posts or edits templates. Settings change only with --live, and only scheduler.posters.times and
+# scheduler.social.plan (see sd_agents/settings.py).
 
 import argparse
 import asyncio
@@ -19,6 +23,7 @@ from zoneinfo import ZoneInfo
 from google.adk.runners import InMemoryRunner
 from google.genai import types
 
+from sd_agents import settings
 from sd_agents.agents import build_coordinator
 from sd_agents.data import make_source
 
@@ -72,6 +77,30 @@ async def snapshot(args):
     await source.close()
 
 
+async def settings_run(args):
+    args.gemini, args.no_save, args.verbose = False, True, False
+    plan = await dry_run(args)
+    source = make_source(args.source, FOLDER / "fixtures")
+    try:
+        record = await settings.apply(plan, source, mode="live" if args.live else "shadow")
+    finally:
+        if hasattr(source, "close"):
+            await source.close()
+    print(f"{record['mode'].upper()} {record['date']}: {len(record['changes'])} change(s) -> {record['file']}")
+    for c in record["changes"]:
+        print(f"- {c['key']}: {c['reason']}")
+        if c["key"] == settings.TIMES_KEY:
+            print(f"    times {c['old'].get('times')} -> {c['new']['times']} ({c['new']['timezone']})")
+        else:
+            for old, new in zip(c["old"]["rules"], c["new"]["rules"]):
+                if old["then"].get("keys") != new["then"].get("keys"):
+                    print(f"    {new.get('name')}: {old['then'].get('keys')} -> {new['then'].get('keys')}")
+        if "change_id" in c:
+            print(f"    change_id {c['change_id']}")
+    if not args.live:
+        print("Shadow mode: nothing was sent.")
+
+
 def show(plan):
     print(f"\nStillDiscount posting plan for {plan['date']} (New York)  [data: {plan['source']}, DRY RUN]\n")
     learning = plan.get("learning", {})
@@ -107,10 +136,17 @@ def main():
     dry.add_argument("--no-save", action="store_true", help="don't save the plan to state/picks")
     dry.add_argument("--gemini", action="store_true", help="also rewrite captions with Gemini (needs GOOGLE_API_KEY)")
     commands.add_parser("snapshot", help="save live admin MCP data into ./fixtures")
+    sets = commands.add_parser("settings", help="work out scheduler setting changes (shadow mode unless --live)")
+    sets.add_argument("--source", choices=["fixtures", "mcp"], default="mcp")
+    sets.add_argument("--date")
+    sets.add_argument("--live", action="store_true", help="really send the changes (needs SD_MCP_WRITE_AUTH_HEADER)")
     args = parser.parse_args()
 
     if args.cmd == "snapshot":
         asyncio.run(snapshot(args))
+        return
+    if args.cmd == "settings":
+        asyncio.run(settings_run(args))
         return
     plan = asyncio.run(dry_run(args))
     if args.json:
