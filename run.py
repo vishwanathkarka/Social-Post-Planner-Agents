@@ -10,6 +10,9 @@
 #                                            them to state/shadow/<date>.json; nothing is sent
 #   python run.py settings --source mcp --live   send those changes (posting_setting_set; logs each change_id)
 #
+# Runs on live data (--source mcp) also add one row each to the agent_weights and agent_plans tables
+# (sd_agents/history.py; needs SD_AGENTS_DB_* in .env).
+#
 # Nothing here posts or edits templates. Settings change only with --live, and only scheduler.posters.times and
 # scheduler.social.plan (see sd_agents/settings.py).
 
@@ -23,7 +26,7 @@ from zoneinfo import ZoneInfo
 from google.adk.runners import InMemoryRunner
 from google.genai import types
 
-from sd_agents import settings
+from sd_agents import history, settings, state
 from sd_agents.agents import build_coordinator
 from sd_agents.data import make_source
 
@@ -87,6 +90,8 @@ async def settings_run(args):
         if hasattr(source, "close"):
             await source.close()
     print(f"{record['mode'].upper()} {record['date']}: {len(record['changes'])} change(s) -> {record['file']}")
+    if args.source == "mcp":
+        history.record_run(plan, record["mode"], state.load_weights(), record["changes"])
     for c in record["changes"]:
         print(f"- {c['key']}: {c['reason']}")
         if c["key"] == settings.TIMES_KEY:
@@ -149,6 +154,8 @@ def main():
         asyncio.run(settings_run(args))
         return
     plan = asyncio.run(dry_run(args))
+    if args.source == "mcp":
+        history.record_run(plan, "dry-run", state.load_weights())
     if args.json:
         print(json.dumps(plan, indent=1, ensure_ascii=False))
     else:
