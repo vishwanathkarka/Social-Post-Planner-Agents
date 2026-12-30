@@ -215,7 +215,24 @@ def name_has_any(name, words):
     return 1.0 if any(word in name for word in words) else 0.0
 
 
-def score_posters(templates, course_count, topic, mood, template_weights, used_recently, seed):
+# Template tags (mood:urgent, ...) that fit each slot mood.
+MOOD_TAGS = {"urgency": "mood:urgent", "top_rated": "mood:pro"}
+WARMUP_POSTS = 5
+
+
+def stats_by_key(stats):
+    """poster_template_stats rows -> {scheduler key: {"posts": n, "clicks": n}} summed over platforms."""
+    out = {}
+    for row in (stats or {}).get("rows", []) if isinstance(stats, dict) else []:
+        cur = out.setdefault(row["template_key"], {"posts": 0, "clicks": 0})
+        cur["posts"] += int(row.get("posts") or 0)
+        cur["clicks"] += int(row.get("clicks") or 0)
+    return out
+
+
+def score_posters(templates, course_count, topic, mood, template_weights, used_recently, seed, stats=None):
+    """Ranks active templates for a slot. Tags (mood:..., occasion:...) and posting stats are used when present."""
+    counts = stats_by_key(stats)
     results = []
     for template in templates:
         if not template.get("active"):
@@ -228,9 +245,13 @@ def score_posters(templates, course_count, topic, mood, template_weights, used_r
 
         name = template["name"]
         key = template["key"]
+        tags = template.get("tags") or []
         mood_fit = name_has_any(name, MOOD_WORDS.get(mood, [])) if mood != "any" else 0.5
+        if MOOD_TAGS.get(mood) in tags:
+            mood_fit = 1
         topic_fit = name_has_any(name, TOPIC_POSTER_WORDS.get(topic, []))
         learned = template_weights.get(key, 1.0)  # 1.0 means no history yet
+        posted = counts.get(template.get("scheduler_key") or f"scene:{key}", {"posts": 0, "clicks": 0})
         fresh = 0.0 if key in used_recently else 1.0
         # Small fixed "random" bit so ties rotate from day to day.
         jitter = int(hashlib.sha1((seed + key).encode()).hexdigest()[:4], 16) / 0xFFFF
@@ -244,6 +265,8 @@ def score_posters(templates, course_count, topic, mood, template_weights, used_r
             why.append(f"suits {topic.replace('_', ' ')} courses")
         if learned > 1.05:
             why.append("did well before")
+        if posted["posts"] < WARMUP_POSTS:
+            why.append(f"still in warm-up ({posted['posts']} posts)")
         if not why:
             why.append("fresh template for variety" if fresh else "best remaining fit")
 
@@ -252,6 +275,9 @@ def score_posters(templates, course_count, topic, mood, template_weights, used_r
             "scheduler_key": template.get("scheduler_key"),
             "name": name,
             "required_courses": needs,
+            "tags": tags,
+            "posts": posted["posts"],
+            "clicks": posted["clicks"],
             "score": round(score, 4),
             "reason": ", ".join(why),
         })

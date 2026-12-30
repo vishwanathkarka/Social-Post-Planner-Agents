@@ -1,0 +1,19 @@
+{
+ "ready": true,
+ "rows": [
+  {
+   "template_key": "scene:promo-offer-badge-4x5",
+   "platform": "telegram",
+   "posts": 12,
+   "clicks": 5,
+   "last_posted_at": "2026-12-29T14:00:00.000Z"
+  },
+  {
+   "template_key": "scene:promo-gemini-surf-4x5",
+   "platform": "linkedin",
+   "posts": 2,
+   "clicks": 0,
+   "last_posted_at": "2026-12-28T14:00:00.000Z"
+  }
+ ]
+}

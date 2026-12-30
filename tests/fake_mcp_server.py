@@ -42,6 +42,11 @@ def poster_templates_list(active: bool | None = None) -> str:
 
 
 @mcp.tool()
+def poster_template_stats(template_key: str | None = None, platform: str | None = None) -> str:
+    return json.dumps(_load("poster_template_stats.json"))
+
+
+@mcp.tool()
 def posting_setting_get(key: str) -> str:
     return json.dumps(_load(f"posting_setting_{key}.json"))
 
