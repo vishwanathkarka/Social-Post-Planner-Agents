@@ -56,6 +56,30 @@ def test_full_dry_run():
     assert len(set(poster_keys)) == len(poster_keys)  # no poster twice in a day
 
 
+def test_poster_scoring_reads_tags_and_stats():
+    from sd_agents import scoring
+    templates = [
+        {"key": "a", "scheduler_key": "scene:a", "name": "Plain card", "active": True, "required_courses": 1, "tags": ["mood:urgent"]},
+        {"key": "b", "scheduler_key": "scene:b", "name": "Plain card two", "active": True, "required_courses": 1, "tags": []},
+    ]
+    stats = {"ready": True, "rows": [{"template_key": "scene:a", "platform": "telegram", "posts": 3, "clicks": 1},
+                                     {"template_key": "scene:a", "platform": "linkedin", "posts": 4, "clicks": 0}]}
+    ranked = scoring.score_posters(templates, 1, "other", "urgency", {}, set(), "2026-12-30", stats)
+    a = next(r for r in ranked if r["key"] == "a")
+    b = next(r for r in ranked if r["key"] == "b")
+    assert ranked[0]["key"] == "a"  # the mood:urgent tag fits the urgency slot
+    assert a["tags"] == ["mood:urgent"] and a["posts"] == 7 and a["clicks"] == 1
+    assert "warm-up" in b["reason"] and b["posts"] == 0
+    # without stats it still ranks
+    assert len(scoring.score_posters(templates, 1, "other", "urgency", {}, set(), "2026-12-30")) == 2
+
+
+def test_stats_tool_is_read_only():
+    from sd_agents.data import READ_ONLY_TOOLS, WRITE_TOOLS
+    assert "poster_template_stats" in READ_ONLY_TOOLS
+    assert WRITE_TOOLS == {"posting_setting_set"}
+
+
 if __name__ == "__main__":
     for name, test in list(globals().items()):
         if name.startswith("test_"):

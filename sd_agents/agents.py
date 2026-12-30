@@ -209,6 +209,10 @@ class PosterPickerAgent(StepAgent):
         st = ctx.session.state
         templates = await self.source.call("poster_templates_list", active=True)
         plan = (await self.source.call("posting_setting_get", key="scheduler.social.plan"))["value"]
+        try:
+            stats = await self.source.call("poster_template_stats")
+        except Exception:  # older MCP without the tool, or no stats yet: rank without them
+            stats = {"ready": False, "rows": []}
         _, used_recently = state.recent_picks(st["run_date"])
 
         slots = []
@@ -218,7 +222,7 @@ class PosterPickerAgent(StepAgent):
             topic = slot["courses"][0]["topic"] if slot["courses"] else "other"
             seed = st["run_date"] + slot["ny_time"]
             ranked = scoring.score_posters(templates, len(slot["courses"]), topic, mood,
-                                           st["weights"]["template"], used_recently | used_today, seed)
+                                           st["weights"]["template"], used_recently | used_today, seed, stats)
             not_used = [r for r in ranked if r["key"] not in used_today]
             if not_used:
                 ranked = not_used

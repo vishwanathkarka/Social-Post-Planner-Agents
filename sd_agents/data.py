@@ -14,6 +14,7 @@ READ_ONLY_TOOLS = {
     "clicks_by_source",
     "social_clicks_by_hour",
     "poster_templates_list",
+    "poster_template_stats",
     "posting_setting_get",
     "job_runs",
 }
@@ -41,6 +42,7 @@ class FixtureSource:
         ("social_clicks_by_hour", "1"): "social_clicks_by_hour_1d.json",
         ("clicks_by_source", "7"): "clicks_by_source_7d.json",
         ("poster_templates_list", ""): "poster_templates_list.json",
+        ("poster_template_stats", ""): "poster_template_stats.json",
     }
 
     def __init__(self, folder):
